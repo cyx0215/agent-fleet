@@ -1,0 +1,77 @@
+{
+  "_notes": [
+    "协调器示例配置（仅使用 tokenEnv 引用环境变量名，严禁写入明文 token/密钥）。",
+    "默认仅监听本机回环地址 127.0.0.1；跨机真机请优先通过 SSH 端口转发（ssh -L）或 Tailscale/WireGuard 私网，并显式设置 allowNonLoopback=true 与 transportSecurity。",
+    "Windows 示例路径可用 ./state/coordinator-state.json 或 E:/fleet-run/coord/coordinator-state.json；Linux 示例路径可用 /var/lib/agent-fleet/coordinator-state.json。",
+    "默认关闭 AI 模拟人工决定（enableSimulatedHuman=false）；仅第三单受控演练可显式设为 true。"
+  ],
+  "host": "127.0.0.1",
+  "port": 18480,
+  "allowNonLoopback": false,
+  "transportSecurity": null,
+  "stateFile": "./state/coordinator-state.json",
+  "bundleDir": "./state/bundles",
+  "maxBundleBytes": 10485760,
+  "enableSimulatedHuman": false,
+  "nodes": [
+    {
+      "nodeId": "node-b-win",
+      "label": "Host B Execution Worker (Windows)",
+      "platform": "win32",
+      "status": "offline",
+      "capabilities": ["mock", "claude", "codex"],
+      "projects": ["agent-fleet-proto"]
+    }
+  ],
+  "tokens": [
+    {
+      "actorId": "initiator-a",
+      "actorType": "agent",
+      "projectId": "agent-fleet-proto",
+      "tokenEnv": "FLEET_INITIATOR_TOKEN",
+      "allowedActions": [
+        "list_nodes",
+        "delegate",
+        "get_task",
+        "send_message",
+        "get_result",
+        "request_human_decision",
+        "bundle_upload",
+        "bundle_download"
+      ],
+      "allowedNodes": ["node-b-win"]
+    },
+    {
+      "actorId": "worker-b",
+      "actorType": "worker",
+      "workerId": "worker-b-proc-1",
+      "projectId": "agent-fleet-proto",
+      "tokenEnv": "FLEET_WORKER_B_TOKEN",
+      "allowedActions": [
+        "worker_heartbeat",
+        "worker_claim",
+        "worker_progress",
+        "worker_deliver",
+        "worker_reconcile",
+        "bundle_upload",
+        "bundle_download"
+      ],
+      "allowedNodes": ["node-b-win"]
+    },
+    {
+      "actorId": "operator-sim",
+      "actorType": "ai_simulator",
+      "projectId": "agent-fleet-proto",
+      "tokenEnv": "FLEET_OPERATOR_SIM_TOKEN",
+      "allowedActions": [
+        "list_nodes",
+        "get_task",
+        "get_result",
+        "list_decisions",
+        "resolve_simulated_decision",
+        "bundle_download"
+      ],
+      "allowedNodes": ["node-b-win"]
+    }
+  ]
+}

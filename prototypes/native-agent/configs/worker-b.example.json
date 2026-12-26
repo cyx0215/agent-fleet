@@ -1,0 +1,35 @@
+{
+  "_notes": [
+    "执行节点 B 示例配置（主动连接协调器轮询领取任务，严禁暴露明文 token）。",
+    "凭据通过 tokenEnv 指定的环境变量读取；模型 API 密钥仅保留在节点 B 本机。",
+    "Windows 注意事项：本机历史存在 D:\\develop\\NodeJS\\claude.cmd (1.0.98) 冲突，使用真实 Claude 时建议显式配置 C:\\nvm4w\\nodejs\\claude.cmd。",
+    "Linux 示例路径：runDir=/var/lib/agent-fleet/worker-b，projectMappings['fixture/pagination']=/srv/git/fixture-pagination.git。",
+    "默认 executor 为 mock。OpenCode 仅用于本机合成仓真实验收，需显式切换并指定精确 provider/model。",
+    "本机实测 Windows OpenCode v2.6.7 与 OpenCode Go 模型 opencode-go/deepseek-v4.1-flash，推理档位 high。模型与额度可能随账号变化。",
+    "Windows 当前命令入口为 C:\\nvm4w\\nodejs\\opencode.cmd。更改安装位置后显式指定 opencodeCommandPath。",
+    "OpenCode 执行采用 ACP 与独立配置目录，不读取项目指令或其他项目配置。目标仅限合成分页文件。原生 MCP、会话导入及跨设备正式接入尚未开放。"
+  ],
+  "workerId": "worker-b-proc-1",
+  "nodeId": "node-b-win",
+  "projectId": "agent-fleet-proto",
+  "coordinatorUrl": "http://127.0.0.1:18480",
+  "transportSecurity": null,
+  "tokenEnv": "FLEET_WORKER_B_TOKEN",
+  "runDir": "./worker-b-run",
+  "pollIntervalMs": 500,
+  "executor": "mock",
+  "model": null,
+  "effort": null,
+  "opencodeCommandPath": null,
+  "allowedModels": [],
+  "maxAttempts": 3,
+  "timeoutMs": 180000,
+  "protectedBranches": ["main", "master"],
+  "allowedBranchPrefixes": ["codex/"],
+  "allowedPaths": ["src/pagination.mjs"],
+  "projectMappings": {
+    "fixture/pagination": "./origin/fixture-pagination.git"
+  },
+  "claudeCommandPath": "C:\\nvm4w\\nodejs\\claude.cmd",
+  "codexPath": "C:\\nvm4w\\nodejs\\codex.cmd"
+}

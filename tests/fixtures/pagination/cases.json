@@ -1,0 +1,10 @@
+[
+  { "id": "missing", "query": {}, "expected": { "value": 20 } },
+  { "id": "below-min", "query": { "limit": "0" }, "expected": { "invalid": true } },
+  { "id": "min", "query": { "limit": "1" }, "expected": { "value": 1 } },
+  { "id": "typical", "query": { "limit": "37" }, "expected": { "value": 37 } },
+  { "id": "max", "query": { "limit": "100" }, "expected": { "value": 100 } },
+  { "id": "above-max", "query": { "limit": "101" }, "expected": { "invalid": true } },
+  { "id": "fraction", "query": { "limit": "1.5" }, "expected": { "invalid": true } },
+  { "id": "non-numeric", "query": { "limit": "abc" }, "expected": { "invalid": true } }
+]

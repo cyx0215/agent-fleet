@@ -1,0 +1,275 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>多机 Agent 协作开发调研 · 2026.12</title><style>
+*{box-sizing:border-box}html{scroll-padding-top:18px}body{margin:0;background:#f6f8fa;color:#23394a;font:16px/1.85 system-ui,'Microsoft YaHei',sans-serif}main{width:min(1080px,100%);margin:auto;background:white;padding:40px clamp(16px,4vw,54px) 64px}header{display:flex;justify-content:space-between;font:600 13px/1.6 monospace;color:#076959;letter-spacing:1px;border-bottom:2px solid #086b5e;padding-bottom:12px}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 14px;background:#eef5f4;padding:16px 20px;font-size:14px;margin:22px 0}a{color:#006458;text-underline-offset:3px;text-decoration:none}a:hover{text-decoration:underline}h1,h2,strong{color:#132f40}h1,h2{line-height:1.35;letter-spacing:-.03em}h1{font-size:clamp(27px,4.4vw,44px);margin:26px 0}h2{font-size:clamp(22px,3.1vw,29px);margin:54px 0 18px;border-top:1px solid #cbd7de;padding-top:24px}h1+p{font-size:18px}h1+p+p{border-left:4px solid #ba6915;background:#fff6e8;padding:15px 20px}p,td,li{overflow-wrap:anywhere}li{padding-left:4px;margin:12px 0}ol{padding-left:22px}.scroll{overflow:auto;margin:24px 0}table{border-collapse:collapse;font-size:14px;line-height:1.7;width:100%;min-width:720px;table-layout:fixed}th,td{padding:12px 14px;vertical-align:top;border-bottom:1px solid #dae4e8}th{background:#163b4d;color:#fff;text-align:left}th:first-child{width:19%}td:first-child{font-weight:600}tr:nth-child(even){background:#f6f9fa}.cite{font:600 12px monospace;white-space:nowrap;background:#e4f3ed;border-radius:3px;padding:2px 4px}#sources{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;font-size:14px}#sources b{display:inline-block;width:32px;font-family:monospace}label,.tools{display:flex;align-items:baseline;gap:12px;cursor:pointer;padding:12px 6px;border-bottom:1px solid #dae4e8}label:has(:checked){background:#eff8f1}label b{color:#076959;margin-right:6px}input[type=checkbox]{accent-color:#067561;min-width:17px;height:17px}button,#name{font:inherit;font-size:14px;border:1px solid #B9C9CD;padding:6px 12px;border-radius:5px;background:white;max-width:100%}button{cursor:pointer}#save{background:#006458;color:white}output{font-weight:bold}.tools{align-items:center;flex-wrap:wrap}#toplink{display:block;text-align:right;margin-top:32px}@media(max-width:750px){nav,#sources{grid-template-columns:1fr}main{padding-top:22px}header{font-size:11px}body{font-size:15px}h1+p{font-size:16px}h2{margin-top:34px}table{min-width:630px}th,td{padding:10px}td:first-child,th:first-child{position:sticky;left:0;background:#eff5f6;color:#143242}}@media print{nav,.tools,#toplink{display:none}main{width:100%;padding:0}body{font-size:11pt}table{min-width:0;font-size:9pt}.scroll{overflow:visible}tr,label{break-inside:avoid}h2{break-after:avoid}}
+</style><main id="top"><header><span>工程选型研究　/　2026.12</span><span>WINDOWS · LINUX · ANDROID</span></header><nav><a href="#s1">01　决策依据</a><a href="#s2">02　六个项目的真实差异</a><a href="#s3">03　哪些模块可以直接用</a><a href="#s4">04　网络、通信与掉线后的行为</a><a href="#s5">05　日常开发与双端操作</a><a href="#s6">06　轻量与稳定性的测量方法</a><a href="#s7">07　分歧核验与决策顺序</a><a href="#s8">08　试点验收清单</a><a href="#s9">09　来源与核验范围</a></nav><h1>多机 Agent 协作开发调研</h1>
+<p><strong>建议先做 Paseo 插件，拿 T3 Code 做对照，暂缓独立开发两套 App。</strong> 选一台通常在线的电脑保存调度状态，Windows 桌面和 Android 共用一张任务表。每台开发节点保留自己的模型登录、仓库与构建环境。先在同一项目验证派工、断线恢复、审查和合并，再决定是否值得自建客户端。</p>
+<p><strong>有一个上线阻断项。</strong> 本机 CLI 为 0.22.1。该版本有跨机订阅在首轮结束后遇到断链、重连后漏掉后续通知的报告。修复已于 2026-12-20 合入主线，晚于 12 月 19 日的发布版，查询时 npm 的 latest 仍是 0.22.1。需让调度端按远端状态与 Git 提交主动核对，等含修复的稳定版通过断线回归后再放开无人值守。上游已复现，本机没有人为断开正在工作的服务。<a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/server/src/server/agent/host-operations/index.ts" rel="noopener noreferrer" target="_blank" title="paseo · 发布版远程观察逻辑">P8</a> <a class="cite" href="https://github.com/getpaseo/paseo/issues/14167" rel="noopener noreferrer" target="_blank" title="Paseo · 断链缺陷及复现环境">P17</a> <a class="cite" href="https://github.com/getpaseo/paseo/pull/14168" rel="noopener noreferrer" target="_blank" title="Paseo · 修复与上游回归结论">P18</a> <a class="cite" href="https://github.com/getpaseo/paseo/releases/tag/v0.22.1" rel="noopener noreferrer" target="_blank" title="Paseo · 稳定版本记录">P19</a></p>
+<h2 id="s1">01　决策依据</h2>
+<p>按一人、两到三台电脑评估。Windows 主力机要能继续开发，Windows 与 Linux 节点可随时上下线。手机离开局域网后也能创建、批准、暂停派工、复查和合并。优先平台创建新会话，支持导入已有历史。私有组网可接受，优先不租公网服务器。桌面 App 可先通过现有应用承载，独立品牌暂按可选项处理。</p>
+<p>研究采用两份相同任务书，分别由独立 Codex CLI 的 GPT-6.1-Sol 和 OpenCode 的 DeepSeek V4.1 Flash 执行，两路均指定 high。各自完成后，再核对发布标签、实现、上游缺陷和本机观测。两路意见只作线索。下文短编号可点击查看原始资料。Paseo、T3 Code、HAPI 按指定发布版评价；Happy、Wisp、Vibe Kanban 另标明取证修订。性能指标除明确列为本机观测外，均为建议或待验证项。</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>决策问题</th>
+<th>判断</th>
+<th>什么时候改变决定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>最少自研即可有双端界面</td>
+<td>Paseo 插件支持跨端页面和远端 SDK，已有 Windows 桌面、Android 与节点后台 <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/README.md" rel="noopener noreferrer" target="_blank" title="paseo · 客户端、私网和工作区">P1</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/plugins/reference.md" rel="noopener noreferrer" target="_blank" title="paseo · 移动端插件、跨主机 API、RPC">P4</a></td>
+<td>安卓无法独立完成核心操作，或插件受限于 Git/审批 API 时，转验 T3 或独立壳</td>
+</tr>
+<tr>
+<td>想尽快体验原生派工</td>
+<td>T3 的远端委派、目标机交互、移动 PR 控件、空闲线程迁移已有实现 <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/remote-access.md" rel="noopener noreferrer" target="_blank" title="t3code · 直连、路由、配对及负载均衡">T1</a> <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/subagents.md" rel="noopener noreferrer" target="_blank" title="t3code · 跨机委派与权限">T2</a> <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/apps/mobile/src/features/pull-requests/PullRequestMergeControls.tsx" rel="noopener noreferrer" target="_blank" title="t3code · 移动合并界面">T7</a></td>
+<td>若两端手选节点已满足、可接受导入裁剪，可直接采用 T3，避免开发插件</td>
+</tr>
+<tr>
+<td>希望服务端统一控制重试</td>
+<td>借鉴 HAPI 的中心回执与 T3 的命令记录，任务账本独立于聊天 <a class="cite" href="https://github.com/tiann/hapi/blob/v0.37.3/docs/guide/peer-sessions.md" rel="noopener noreferrer" target="_blank" title="hapi · Hub 回执、权限、worktree 与跨机派工">H1</a> <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/internals/01_architecture.md" rel="noopener noreferrer" target="_blank" title="t3code · 回执、事务与副作用">T5</a></td>
+<td>实测上游已能覆盖目标时删掉重复逻辑</td>
+</tr>
+<tr>
+<td>希望减少常驻负担</td>
+<td>先只启一套节点后台，中心只在常在线机运行一份；工作机不重复安装桌面组件</td>
+<td>若闲置节点开销超预算，再换轻量执行器，保留双端操作协议</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>为什么两路首选不同。</strong> Sol 偏重开箱即用的跨机委派和恢复设计，选 T3。DeepSeek 偏重插件、导入与现有部署，选 Paseo。用户明确要求安卓同等调度、尽量复用，跨端插件能让调度策略只实现一次，因此优先验证 Paseo。现阶段没有证据说明它运行得比 T3 更快。</p>
+<h2 id="s2">02　六个项目的真实差异</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>项目与许可</th>
+<th>派工与协作</th>
+<th>PC、Android、导入</th>
+<th>复用建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Paseo 0.22.1</strong> · Apache-2.0，第三方另计 <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/README.md" rel="noopener noreferrer" target="_blank" title="paseo · 客户端、私网和工作区">P1</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/LICENSE" rel="noopener noreferrer" target="_blank" title="paseo · Apache 2.0 及第三方声明">P2</a></td>
+<td>daemon 单跳连接，远程创建工作区、派工、追问和订阅。SQLite 保存订阅，有已知断链缺陷 <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/docs/connected-hosts.md" rel="noopener noreferrer" target="_blank" title="paseo · 单跳、授权、跨机调用与未知结果">P3</a> <a class="cite" href="https://github.com/getpaseo/paseo/issues/14167" rel="noopener noreferrer" target="_blank" title="Paseo · 断链缺陷及复现环境">P17</a></td>
+<td>桌面、Android、Web 及 CLI。插件可共用页面，存在 provider 导入与 OpenCode 浏览器用例。安卓完整保真仍须验证 <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/plugins/reference.md" rel="noopener noreferrer" target="_blank" title="paseo · 移动端插件、跨主机 API、RPC">P4</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/server/src/server/agent/import-sessions.ts" rel="noopener noreferrer" target="_blank" title="paseo · 导入、去重与 provider 会话">P9</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/app/e2e/browser/import-session.opencode.real.spec.ts" rel="noopener noreferrer" target="_blank" title="paseo · 浏览器 OpenCode 导入测试">P10</a></td>
+<td>先直接使用官方客户端和后台，以插件扩展任务视图和规则</td>
+</tr>
+<tr>
+<td><strong>T3 Code v0.1.17</strong> · MIT <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/README.md" rel="noopener noreferrer" target="_blank" title="t3code · 桌面与移动发行形态">T9</a> <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/LICENSE" rel="noopener noreferrer" target="_blank" title="t3code · 许可">T10</a></td>
+<td>单向链接，可跨机委派、发消息和查看子任务。空闲时可搬迁代码与对话 <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/remote-access.md" rel="noopener noreferrer" target="_blank" title="t3code · 直连、路由、配对及负载均衡">T1</a> <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/subagents.md" rel="noopener noreferrer" target="_blank" title="t3code · 跨机委派与权限">T2</a></td>
+<td>Windows 和 Android，手机有合并控件。自动负载均衡配置限 Web/桌面且按客户端生效，导入有上限 <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/remote-access.md" rel="noopener noreferrer" target="_blank" title="t3code · 直连、路由、配对及负载均衡">T1</a> <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/welcome-page.md" rel="noopener noreferrer" target="_blank" title="t3code · 导入范围与保真度">T3</a> <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/apps/mobile/src/features/pull-requests/PullRequestMergeControls.tsx" rel="noopener noreferrer" target="_blank" title="t3code · 移动合并界面">T7</a></td>
+<td>实际对照组。优先试用原生交互，借鉴回执、工作流与分工</td>
+</tr>
+<tr>
+<td><strong>HAPI v0.37.3</strong> · AGPL-3.0 <a class="cite" href="https://github.com/tiann/hapi/blob/v0.37.3/README.md" rel="noopener noreferrer" target="_blank" title="hapi · 架构和分发">H5</a> <a class="cite" href="https://github.com/tiann/hapi/blob/v0.37.3/LICENSE" rel="noopener noreferrer" target="_blank" title="hapi · 许可">H6</a></td>
+<td>同 Hub 和命名空间内可按机器派工，支持工作树、排队、引导和 Hub 持久回执 <a class="cite" href="https://github.com/tiann/hapi/blob/v0.37.3/docs/guide/peer-sessions.md" rel="noopener noreferrer" target="_blank" title="hapi · Hub 回执、权限、worktree 与跨机派工">H1</a> <a class="cite" href="https://github.com/tiann/hapi/blob/v0.37.3/cli/src/commands/spawnPeer.ts" rel="noopener noreferrer" target="_blank" title="hapi · CLI 参数校验">H4</a></td>
+<td>Android 原生商店版收费，有源码；桌面主要是网页。安卓终端等有缺口，Web 可导入五种会话 <a class="cite" href="https://github.com/tiann/hapi/blob/v0.37.3/docs/guide/import-local-sessions.md" rel="noopener noreferrer" target="_blank" title="hapi · 五种导入与并发写风险">H2</a> <a class="cite" href="https://github.com/tiann/hapi/blob/v0.37.3/docs/guide/native-apps.md" rel="noopener noreferrer" target="_blank" title="hapi · Android 实际能力">H3</a></td>
+<td>借鉴回执和导入流程。涉及发行或网络提供修改版时，单独评估许可义务</td>
+</tr>
+<tr>
+<td><strong>Happy</strong> · e994062，另核 Happy Agent v2026.12.4，MIT <a class="cite" href="https://github.com/slopus/happy/blob/e99406217f7bdff834648e60af32724802dbb5b9/README.md" rel="noopener noreferrer" target="_blank" title="happy · 客户端与分仓关系">Y1</a> <a class="cite" href="https://github.com/slopus/happy/blob/e99406217f7bdff834648e60af32724802dbb5b9/LICENSE" rel="noopener noreferrer" target="_blank" title="happy · 许可">Y3</a> <a class="cite" href="https://github.com/slopus/happy-agent/blob/v2026.12.4/LICENSE" rel="noopener noreferrer" target="_blank" title="Happy Agent · 许可">Y5</a></td>
+<td>安卓可按 machineId 启动；新 Agent 的双向消息需单独配对，重连不重放消息 <a class="cite" href="https://github.com/slopus/happy/blob/e99406217f7bdff834648e60af32724802dbb5b9/packages/happy-android/app/src/main/kotlin/com/slopus/happy/sync/MachineOps.kt" rel="noopener noreferrer" target="_blank" title="happy · Android 指定节点 RPC">Y2</a> <a class="cite" href="https://github.com/slopus/happy-agent/blob/v2026.12.4/docs/recipe/peer-messaging.md" rel="noopener noreferrer" target="_blank" title="Happy Agent · 显式点对点通信与丢失确认">Y4</a></td>
+<td>桌面、移动、Agent 分仓。能指定机器启动会话；完整跨机交付和合并仍缺证据</td>
+<td>参考 Android 的机器选择、断线提示和会话恢复，避免混用两代协议</td>
+</tr>
+<tr>
+<td><strong>Wisp</strong> · 490cf71，MIT <a class="cite" href="https://github.com/M0xoo/wisp/blob/490cf71c3c36e9a2f738dd86f6cc9455c32ba9fe/README.md" rel="noopener noreferrer" target="_blank" title="wisp · 桌面端、Alpha 阶段和手机计划">W1</a> <a class="cite" href="https://github.com/M0xoo/wisp/blob/490cf71c3c36e9a2f738dd86f6cc9455c32ba9fe/LICENSE" rel="noopener noreferrer" target="_blank" title="wisp · 许可">W3</a></td>
+<td>ADR 0059 设计了跨机复制工作目录和返回补丁，冲突时保留补丁 <a class="cite" href="https://github.com/M0xoo/wisp/blob/490cf71c3c36e9a2f738dd86f6cc9455c32ba9fe/docs/adr/0059-a-delegate-on-another-machine-works-on-a-copy.md" rel="noopener noreferrer" target="_blank" title="wisp · ADR 0059 跨机副本与补丁">W2</a></td>
+<td>取证修订标注 Alpha，手机原生端还在计划中</td>
+<td>参考补丁交接与冲突保留；仅在必须转交未提交改动时考虑</td>
+</tr>
+<tr>
+<td><strong>Vibe Kanban</strong> · 09576b3，Apache-2.0 <a class="cite" href="https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md" rel="noopener noreferrer" target="_blank" title="vibe-kanban · 工作区与自托管">V1</a> <a class="cite" href="https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/LICENSE" rel="noopener noreferrer" target="_blank" title="vibe-kanban · 许可">V3</a></td>
+<td>工作区、看板与 Git 隔离有参考价值；缺少本要求的双端派工证据</td>
+<td>公司公告转社区维护，不能把历史托管能力作为依赖 <a class="cite" href="https://www.vibekanban.com/blog/shutdown" rel="noopener noreferrer" target="_blank" title="Bloop · 项目交接公告">V4</a></td>
+<td>worktree-manager 依赖内部 git、utils 和 Tokio，优先参考设计 <a class="cite" href="https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/crates/worktree-manager/Cargo.toml" rel="noopener noreferrer" target="_blank" title="vibe-kanban · 内部 Git、utils 与运行时依赖">V2</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>没有一款在本次调研中通过了两台真机和一部安卓手机的全部验收。产品文档、源码存在和实际运行结果分别处理。</p>
+<h2 id="s3">03　哪些模块可以直接用</h2>
+<p><strong>首选组合。</strong> 把常在线节点记作 C，主力机记作 A，另一闲置节点记作 B。两台电脑时 C 同时做 B。C 可以是 Windows 或 Linux；如两者在线率相同，优先试 Linux 常驻。让主力机合盖、桌面 App 退出或手机锁屏时，服务仍能管理其余在线节点。在 C 离线时，手机与 A 可直接查看已配对的工作节点，统一调度暂时只读，禁止各自选出新中心。</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>责任</th>
+<th>优先复用</th>
+<th>自己补的最小部分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一台机器上的执行</td>
+<td>每个节点安装同一已验证版本的 Paseo daemon 和所需 CLI。OpenCode v2 最低门槛见提供方说明 <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/supported-providers/opencode.md" rel="noopener noreferrer" target="_blank" title="paseo · OpenCode 版本及模式">P15</a></td>
+<td>每个项目保存节点仓库路径、能用的 provider 和模型、最大并发、允许的测试命令。路径按节点映射</td>
+</tr>
+<tr>
+<td>调度界面</td>
+<td>在 C 安装一个插件，通过 @getpaseo/plugin 的客户端页面、侧栏、通知和 RPC 同时服务桌面及手机 <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/plugins/reference.md" rel="noopener noreferrer" target="_blank" title="paseo · 移动端插件、跨主机 API、RPC">P4</a></td>
+<td>一张任务表、一个任务详情、一个待处理列表。桌面与 Android 共用操作语义，布局可不同</td>
+</tr>
+<tr>
+<td>跨机接口</td>
+<td>插件服务端通过 context.paseo.hosts.client(serverId) 访问远端，按作用域释放。独立服务备选 @getpaseo/client <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/docs/connected-hosts.md" rel="noopener noreferrer" target="_blank" title="paseo · 单跳、授权、跨机调用与未知结果">P3</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/plugins/reference.md" rel="noopener noreferrer" target="_blank" title="paseo · 移动端插件、跨主机 API、RPC">P4</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/sdk/reference.md" rel="noopener noreferrer" target="_blank" title="paseo · SDK 接口边界">P13</a></td>
+<td>连接登记、目标路径校验、统一任务 ID、断线后查询。远端的插件事件不会自动转发到 C</td>
+</tr>
+<tr>
+<td>创建、消息与恢复</td>
+<td>复用工作区和 agent SDK，目标机创建工作区后指定 provider 与 model；Agent 工具用 list_hosts、create_agent、send_agent_prompt、subscribe_agent 和状态查询 <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/docs/connected-hosts.md" rel="noopener noreferrer" target="_blank" title="paseo · 单跳、授权、跨机调用与未知结果">P3</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/sdk/agents.md" rel="noopener noreferrer" target="_blank" title="paseo · Agent 标签、等待与超时">P5</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/sdk/workspaces.md" rel="noopener noreferrer" target="_blank" title="paseo · 工作区操作">P16</a></td>
+<td>业务记录保存目标主机、工作区、Agent ID、当前轮次、分支与提交。超时后先查状态</td>
+</tr>
+<tr>
+<td>Git 与审查</td>
+<td>优先打开宿主现有 Diff、权限卡和 PR 页面，先测实际仓库服务对 merge 的支持 <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/app/src/git/merge-capability.ts" rel="noopener noreferrer" target="_blank" title="paseo · 合并能力判断">P14</a></td>
+<td>给审批绑定被审提交和目标分支版本。若宿主无法校验，集中调用仓库平台的带条件合并接口或转人工，不让 Agent 凭对话自行合并</td>
+</tr>
+<tr>
+<td>模型与历史</td>
+<td>复用原机登录、provider 模式及导入入口。本机 CLI 有 paseo import，仓库有 OpenCode 导入用例 <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/server/src/server/agent/import-sessions.ts" rel="noopener noreferrer" target="_blank" title="paseo · 导入、去重与 provider 会话">P9</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/app/e2e/browser/import-session.opencode.real.spec.ts" rel="noopener noreferrer" target="_blank" title="paseo · 浏览器 OpenCode 导入测试">P10</a></td>
+<td>标出历史来源、缺失信息和原工作目录，同一会话只留一个写入者。导入权限不沿用旧批准</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>值得先验证的限制。</strong> 插件服务端是受信任代码。首轮只在 C 部署自有插件，普通工作机优先保留标准 daemon。先验证支持的 RPC、持久化目录、插件升级重载与崩溃后重启，以及能否从手机跳到指定远端的权限卡、Diff 和 PR；不把未公开 API 当作长期依赖。若后台任务不能随插件可靠驻留，改为单个用户态服务使用公开 SDK，插件只读写这一个服务。若安卓插件入口不能完成审批，再考虑独立客户端。</p>
+<p><strong>Paseo Hub 是另一个可选组件。</strong> 它已经支持在本机使用嵌入式 PGlite，适合按 GitHub、计划或 webhook 触发流程。需要单独登记并授予执行权，授权范围可覆盖整台 daemon。首轮以手动派工为主，先不引入；若后续需要外部事件，先试 Hub 的现成触发器能否省掉自写逻辑。<a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/hub/self-hosting/index.md" rel="noopener noreferrer" target="_blank" title="paseo · 本地 Hub 与 PGlite">P11</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/docs/hub.md" rel="noopener noreferrer" target="_blank" title="paseo · 连接模型与执行权">P12</a></p>
+<p><strong>保留 T3 的选择权。</strong> 用 v0.1.17 的原生委派及移动 PR 页面执行同一套验收。其 Labs Workflows 可持久保存步骤、等待人工决定，适合固定流程；工作流脚本按版本管理。编排层在同一事务记录事件、投影、回执和待执行动作，随后才执行外部动作，失去 provider 进程时部分动作会终止。适合借鉴这一边界，直接抽离服务端代码要先评估与运行时和数据库的耦合。<a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/internals/01_architecture.md" rel="noopener noreferrer" target="_blank" title="t3code · 回执、事务与副作用">T5</a> <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/workflows.md" rel="noopener noreferrer" target="_blank" title="t3code · 实验性工作流与检查点">T6</a> <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/apps/server/src/orchestration-v2/DelegateLaunches.ts" rel="noopener noreferrer" target="_blank" title="t3code · 执行器委派">T8</a></p>
+<h2 id="s4">04　网络、通信与掉线后的行为</h2>
+<ol>
+<li><strong>手机、A、B、C 接入同一私有网络。</strong> 推荐先试 Tailscale，自家网络可直连，受限网络可能走中继。私网 Serve 可作为内网入口，验证 WebSocket、证书与手机重连。无需自租公网主机，但仍可能依赖服务商的协调与中继。保持设备认证，避免把开发后台直接暴露公网。分别记录局域网、蜂窝直连和中继时延。<a class="cite" href="https://tailscale.com/kb/1257/connection-types" rel="noopener noreferrer" target="_blank" title="Tailscale · 直连与中继路径">N1</a> <a class="cite" href="https://tailscale.com/kb/1312/serve" rel="noopener noreferrer" target="_blank" title="Tailscale · 私网 Serve">N2</a></li>
+<li><strong>客户端和节点连接分开注册。</strong> 桌面和手机分别配对 C 及需要直接操作的节点。再在 C 的 daemon 上登记 A 和 B，让调度 Agent 从 C 发起单跳调用。C→A 不授予 A→C；不能假设 A→C→B 可传递调用。远端由 serverId 定位，显示名称只用于展示。<a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/docs/connected-hosts.md" rel="noopener noreferrer" target="_blank" title="paseo · 单跳、授权、跨机调用与未知结果">P3</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/server/src/server/connected-hosts/hosts.e2e.test.ts" rel="noopener noreferrer" target="_blank" title="paseo · 路由、授权与派工测试">P7</a></li>
+<li><strong>跨机协商有两条路径。</strong> 默认让 A、B 各自向 C 的任务记录回报，由 C 产生新的投递。每条记录带任务、发件人、收件人、消息 ID、回复对象和有效期。需要低延迟直聊时才把 A→B 与 B→A 分别授权。完成通知只更新状态，只有明确请求才唤醒另一模型，设置轮数和预算上限，避免互相循环。</li>
+<li><strong>出现未知结果时停止自动重派。</strong> 从目标机查询原 Agent、标签、工作区、分支和最近活动。已存在则接续，确证没创建才重试；无法确认时显示“待核对”，由人处理。恢复通知可能遗漏事件，主动补快照，客户端关闭后也保持核对。模型输出“已完成”需配合测试结果和提交才能进审查。<a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/docs/connected-hosts.md" rel="noopener noreferrer" target="_blank" title="paseo · 单跳、授权、跨机调用与未知结果">P3</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/sdk/agents.md" rel="noopener noreferrer" target="_blank" title="paseo · Agent 标签、等待与超时">P5</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/sdk/events.md" rel="noopener noreferrer" target="_blank" title="paseo · 快照与重连事件">P6</a></li>
+</ol>
+<p><strong>调度台的最小数据模型。</strong> 在常在线电脑使用一份本地 SQLite，单个写入进程，绝不把数据库文件放在多机共享目录。任务、执行尝试、待发命令、结果事件和审批分开记录。一次状态变更与它要投递的命令在同一事务写入，重复命令以唯一 ID 去重。每个尝试有递增编号，旧机器迟到的结果只能作为历史附件。对 Git 合并、发布之类有副作用的操作，必须检查远端最终状态，数据库无法保证外部行为只发生一次。</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>触发点</th>
+<th>用户看到什么</th>
+<th>系统动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>手机与 PC 同时点开始或批准</td>
+<td>返回同一任务或提示状态已变</td>
+<td>版本条件写入，消费一次审批；离线审批不静默补交</td>
+</tr>
+<tr>
+<td>发出请求后网络断开</td>
+<td>待核对，显示最后确认时间</td>
+<td>先核实远端；心跳过期只冻结分配，不直接启动第二份</td>
+</tr>
+<tr>
+<td>节点休眠、C 重启</td>
+<td>某节点离线，其他机器保持各自执行状态</td>
+<td>C 恢复后读账本，补拉状态和提交，验证 Agent 进程实际存活</td>
+</tr>
+<tr>
+<td>任务要换机</td>
+<td>显示最近能恢复的提交、未同步改动风险</td>
+<td>有明确检查点才换机，新尝试用新分支；只允许当前尝试进入合并审批</td>
+</tr>
+<tr>
+<td>依赖变更、分支冲突、CI 失败</td>
+<td>对应任务阻塞，列明文件和责任人</td>
+<td>仅重跑受影响的依赖和测试，过期批准全部失效</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s5">05　日常开发与双端操作</h2>
+<p><strong>从项目开始。</strong> PC 端默认打开当前项目，左侧按项目和分支筛选，中间按待处理、运行、受阻、待审查展示任务，右边直接显示对话、Diff 和测试。顶部只有新建、分配、暂停接活。 Android 首页先列待审批、失败和待审查，进入任务后也能切换到设备、分支、对话和测试。分配、改派、停止、审批、导入、查看差异、驳回和合并共用权限与任务版本。每张卡都能看清电脑、Agent、分支和最后确认时间。</p>
+<p><strong>一个具体例子。</strong> 你在 A 上开发登录页面，想让两台空闲机协助补接口与回归测试。</p>
+<ol>
+<li>保存接口约定为提交 S，交给其余节点。未提交草稿留在原机。如果没有现成远端，在 C 上用私网 Git 裸仓库做试验；要用 PR 保护与 CI 时优先利用已有仓库服务，裸仓库本身没有 PR 界面。</li>
+<li>B 的 Codex 从 S 拉出 feature/auth-api，C 的 OpenCode 从同一 S 拉出 test/auth-errors。各节点先有仓库副本，再用本地 worktree 做任务级隔离。同机 worktree 共享一部分 Git 数据，不会把文件自动同步至别的电脑。并行前先定接口字段与错误码，共享锁文件和数据库迁移分给唯一负责人。<a class="cite" href="https://git-scm.com/docs/git-worktree" rel="noopener noreferrer" target="_blank" title="Git · worktree 与共享引用">G1</a></li>
+<li>B 发消息建议修改错误字段，在任务里引用契约版本和提交。C 明确回复收到再调整用例；关键决定写回仓库。平台在两个工作区分别保留执行命令、退出码、提交、基线、耗时和日志引用。Windows/Linux 分别验证大小写、换行、路径、权限与依赖锁，端口和测试数据库按任务隔离。</li>
+<li>独立审查在新的临时工作区合并两个已提交版本，连同最新主分支做集成测试。手机审查页面呈现改动摘要、实际 Diff、测试是否针对当前代码、冲突、预计合并目标。人批准后仅允许提交集合与目标版本完全匹配的合并，仓库分支保护继续生效。任何推送或主分支前移都会使旧测试和批准失效。</li>
+<li>回读远端确认已合并再归档。保留未推送分支、失败日志和未提交变更。集成失败时只退回有问题的任务；不能直接覆盖开发人员正在使用的目录。</li>
+</ol>
+<p><strong>平台启动与历史导入分开验收。</strong> Paseo 可按提供方、会话 ID 和工作目录导入。先拿非敏感的 Claude、Codex、OpenCode 测试会话，每个含早期约定、工具调用和一个附件，停止原写入者后分别在两端导入、追问、重复导入。确认能否看见旧消息、底层模型是否真正延续上下文、是否有双写。T3 v0.1.17 欢迎页列 Claude Code、Codex、Pi，最多保留 200 条可见消息，省略附件和工具活动，未列 OpenCode。HAPI 支持 Claude、Codex、Cursor、OpenCode、Pi，导入流程有来源差异。首版不承诺无缝接手任意终端里的活跃进程。<a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/server/src/server/agent/import-sessions.ts" rel="noopener noreferrer" target="_blank" title="paseo · 导入、去重与 provider 会话">P9</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/app/e2e/browser/import-session.opencode.real.spec.ts" rel="noopener noreferrer" target="_blank" title="paseo · 浏览器 OpenCode 导入测试">P10</a> <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/welcome-page.md" rel="noopener noreferrer" target="_blank" title="t3code · 导入范围与保真度">T3</a> <a class="cite" href="https://github.com/tiann/hapi/blob/v0.37.3/docs/guide/import-local-sessions.md" rel="noopener noreferrer" target="_blank" title="hapi · 五种导入与并发写风险">H2</a></p>
+<h2 id="s6">06　轻量与稳定性的测量方法</h2>
+<p><strong>本机只读观测。</strong> Windows 上已有 Paseo 正在运行。仅采集状态所指 Node 进程和匹配 Paseo 的一个直接 Node 子进程。约 60.47 秒、每两秒一次、31 组。合计工作集最小 119.77 MiB，中位数 119.83 MiB，最大 119.98 MiB。私有提交中位数 315.00 MiB。累计处理器时间增加 0.09375 秒，约为单逻辑核心的 0.155%，在这台 20 逻辑处理器机器上折算整机约 0.008%。短窗口受计时粒度影响。工作集可能重复计入共享页，私有提交不等于物理常驻内存，两项不能相加。</p>
+<p>样本没有人为施加压力，也没有为了得到“空闲”数据而中止现有任务。没有证明后台完全空闲、常驻进程与已升级 CLI 使用相同二进制，也未包含桌面窗口、所有后代、独立的模型 CLI、构建工具、VPN 或 Android。不能据此排名。随附脱敏采样表，可复算。</p>
+<p><strong>本机 Git 演练。</strong> Git 2.56.0.windows.2，隔离临时目录，1 个本地裸仓库、3 个独立克隆。两条分支同源 707957b，先成功合入临时版本 75a557b；再推送新头 3770955，检出与已审版本不一致；制造同一文件冲突，Git 报告冲突后中止临时合并。主分支未移动，主力工作区草稿保留。此演练只验证 Git 机制和版本比较逻辑，没有测试产品自动撤销批准、真实跨机网络或模型质量。</p>
+<p><strong>建议初始预算。</strong> 以下数值用于决定是否继续，尚未得到跨机实测。以同一仓库、相同模型和指令、同一台机器分别比较裸 CLI、Paseo、T3；先预热再重复。记录完整进程树，扣除同场景裸 CLI 的基础开销，同时保留归因前原始数据。</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>建议通过条件</th>
+<th>验证方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工作节点</td>
+<td>空闲 15 分钟平均低于一个逻辑核心的 1%，合计工作集目标 ≤250 MiB</td>
+<td>排除模型和构建，后台与桌面分测，另列私有提交；Linux 记录 PSS，平台间分栏比较</td>
+</tr>
+<tr>
+<td>主力机响应</td>
+<td>同一构建和测试的中位耗时劣化 ≤5%，长日志不阻塞输入</td>
+<td>裸跑与开台交替各 10 次，分别压 1/3/6 个任务。超过阈值将主力机设为只接受手动任务</td>
+</tr>
+<tr>
+<td>控制延迟</td>
+<td>本地或私网直连命令确认 P95 ≤500 ms，蜂窝目标 ≤2 s</td>
+<td>计 100 次无副作用操作，从点击到服务端落盘确认；首个模型输出另计，区分直连和中继</td>
+</tr>
+<tr>
+<td>可靠性</td>
+<td>恢复联网后 30 秒内状态一致或明确显示未知，零静默遗失、零重复合并</td>
+<td>30 次不同时点断线，重启调度服务，验证原始记录、Agent 状态和 Git 引用</td>
+</tr>
+<tr>
+<td>长时运行</td>
+<td>8 小时短测后再做 24 小时；相同冷却状态工作集增幅目标 ≤15%</td>
+<td>记录进程、句柄、日志增长与僵尸任务。手机熄屏 30 分钟后重新进入并补拉</td>
+</tr>
+<tr>
+<td>真实效率</td>
+<td>端到端交付中位耗时降低约 20%，质量不降且成本在预算内</td>
+<td>选 5 组大小类似任务对照，计入拆解、排队、冲突、重做、人审、模型用量，单独记录失败与限额</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>默认节流。</strong> 每台闲置机先给 1 个执行槽，主力机默认手动选择，忙时只停止接新工作。按项目可用、环境、模型权限和余额过滤，再按空闲槽位、近期构建负载与网络稳定性排序。共享账号设全局并发上限。仅给前台会话持续传日志，其他任务传状态摘要，长内容按需拉取；断线才密集核对，恢复后退避。手机通过通知唤起后补拉，不能依赖常驻连接或及时推送来完成审批。</p>
+<h2 id="s7">07　分歧核验与决策顺序</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>两路调研中需要纠正或补证的说法</th>
+<th>核实结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paseo 的持久订阅可保证断线后恢复</td>
+<td>设计上保存关系。<a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/docs/connected-hosts.md" rel="noopener noreferrer" target="_blank" title="paseo · 单跳、授权、跨机调用与未知结果">P3</a> 实际 0.22.1 出现首轮完成后断链使观察停滞的报告，修复 b57bb4e 已并入 main。发布版中远端观察逻辑缺少这次补丁。不要只等完成通知。<a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/server/src/server/agent/host-operations/index.ts" rel="noopener noreferrer" target="_blank" title="paseo · 发布版远程观察逻辑">P8</a> <a class="cite" href="https://github.com/getpaseo/paseo/issues/14167" rel="noopener noreferrer" target="_blank" title="Paseo · 断链缺陷及复现环境">P17</a> <a class="cite" href="https://github.com/getpaseo/paseo/pull/14168" rel="noopener noreferrer" target="_blank" title="Paseo · 修复与上游回归结论">P18</a></td>
+</tr>
+<tr>
+<td>T3 Windows 没有后台服务</td>
+<td>发布版文档明确支持任务计划程序，要求用户保持登录。锁屏和注销必须分测。链接无传递权限，空闲 30 天会过期，旁观和直接操作权限有差别。<a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/remote-access.md" rel="noopener noreferrer" target="_blank" title="t3code · 直连、路由、配对及负载均衡">T1</a> <a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/background-service.md" rel="noopener noreferrer" target="_blank" title="t3code · 后台运行与 Windows 登录限制">T4</a></td>
+</tr>
+<tr>
+<td>HAPI 不能自动准备工作树</td>
+<td>发布版文档和 spawnPeer.ts 均有 worktree 选项，默认 simple。replyVia 选择 hub 时可跨重启等待，调用者自行等待则不同。还须显式核对默认授权模式。<a class="cite" href="https://github.com/tiann/hapi/blob/v0.37.3/docs/guide/peer-sessions.md" rel="noopener noreferrer" target="_blank" title="hapi · Hub 回执、权限、worktree 与跨机派工">H1</a> <a class="cite" href="https://github.com/tiann/hapi/blob/v0.37.3/cli/src/commands/spawnPeer.ts" rel="noopener noreferrer" target="_blank" title="hapi · CLI 参数校验">H4</a></td>
+</tr>
+<tr>
+<td>Happy 只能用手机看任务</td>
+<td>Android 代码有定向机器的启动 RPC，Happy Agent 另有跨机消息配置。后者需要显式配置且重连不自动重放，尚不足以判定整个 PR 流程可用。<a class="cite" href="https://github.com/slopus/happy/blob/e99406217f7bdff834648e60af32724802dbb5b9/packages/happy-android/app/src/main/kotlin/com/slopus/happy/sync/MachineOps.kt" rel="noopener noreferrer" target="_blank" title="happy · Android 指定节点 RPC">Y2</a> <a class="cite" href="https://github.com/slopus/happy-agent/blob/v2026.12.4/docs/recipe/peer-messaging.md" rel="noopener noreferrer" target="_blank" title="Happy Agent · 显式点对点通信与丢失确认">Y4</a></td>
+</tr>
+<tr>
+<td>现成方案已经实现双端完全对等</td>
+<td>T3 有安卓合并控件，Paseo 有跨端扩展，HAPI 安卓有缺项。都需逐项带权限验收，不能从客户端存在推导完整能力。<a class="cite" href="https://github.com/pingdotgg/t3code/blob/v0.1.17/apps/mobile/src/features/pull-requests/PullRequestMergeControls.tsx" rel="noopener noreferrer" target="_blank" title="t3code · 移动合并界面">T7</a> <a class="cite" href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/plugins/reference.md" rel="noopener noreferrer" target="_blank" title="paseo · 移动端插件、跨主机 API、RPC">P4</a> <a class="cite" href="https://github.com/tiann/hapi/blob/v0.37.3/docs/guide/native-apps.md" rel="noopener noreferrer" target="_blank" title="hapi · Android 实际能力">H3</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>试点顺序。</strong> 先用两台电脑和一个可丢弃仓库把同一任务分别跑在 Paseo 和 T3 上。先做普通任务，然后做掉线与并发审批，最后比较开销。避免两个平台同时写一个工作区。第一轮先手选节点，暂不做自适应调度。若 T3 已能覆盖必要操作且缺少的导入可接受，直接使用；如果两端需要一致规则和自定义任务队列，就实现 Paseo 插件的最小版本。只有宿主缺少所需能力或资源持续超预算时，才另做桌面壳或独立 Android App。独立客户端继续复用同一套任务服务和节点适配层。</p>
+<p><strong>试点暂停条件。</strong> 未经批准合并、同一任务重复产生不可撤销结果、任务发到错误目录或机器、审批期间代码已变化仍能提交，任一出现都暂停自动派工。没有明确恢复路径的静默丢单同样阻断上线。测试先用专用项目和测试会话，不在正在使用的机器上模拟断电。</p><h2 id="s8">08　试点验收清单</h2><p>勾选表示本轮已通过。请给两个候选分别保存记录，下载的文本可以离线留档。刷新会重置本页。</p><div class="tools"><output>0 / 15</output><input aria-label="试点名称" id="name" placeholder="项目与版本"/><button id="save">导出验收记录</button><button id="reset">重置</button></div><div id="tests"><label><input type="checkbox"/><span><b>双端</b> 新建任务并指定目标机、模型、推理档位及分支，目标机实际参数正确。</span></label><label><input type="checkbox"/><span><b>双端</b> 两端可见同一任务及其所在机器，PC 发起后 Android 续发，反向也成功。</span></label><label><input type="checkbox"/><span><b>双端</b> 手机独立完成查看 Diff、批准或拒绝、停止、重新分配与人工合并，无需回到 PC。</span></label><label><input type="checkbox"/><span><b>双端</b> 锁屏半小时，再由 Wi-Fi 切到移动网络，能补齐任务与过期审批。</span></label><label><input type="checkbox"/><span><b>导入</b> Codex、Claude、OpenCode 各一条测试会话，检验早期约定、附件、工具历史和重复导入。</span></label><label><input type="checkbox"/><span><b>跨机</b> A 请求 B 交付契约，B 回传版本与提交；移除反向授权后不能越权启动第三台电脑。</span></label><label><input type="checkbox"/><span><b>恢复</b> 首轮完成后断开主机连接，远端完成第二轮，恢复后核对第二轮并收到第三轮通知。</span></label><label><input type="checkbox"/><span><b>恢复</b> 模拟创建请求已送达但确认丢失，恢复后只有一个有效执行尝试和一条任务分支。</span></label><label><input type="checkbox"/><span><b>恢复</b> 常驻中心关闭再启动。远端在继续执行时不得重复派工，恢复后展示最后确认时间。</span></label><label><input type="checkbox"/><span><b>恢复</b> Windows 锁屏、注销、重新登录与 Linux 重启分测，记录常驻进程与凭据可用性。</span></label><label><input type="checkbox"/><span><b>审查</b> 对同一请求双端同时审批，仅一次生效。撤销设备后旧批准入口失效。</span></label><label><input type="checkbox"/><span><b>审查</b> 追加提交或目标分支前移后，旧批准作废，合并结果重新测试。</span></label><label><input type="checkbox"/><span><b>审查</b> 同一文件冲突时自动合并停下，主力机未提交草稿保留，用户能看到冲突文件。</span></label><label><input type="checkbox"/><span><b>性能</b> 独立测后台、桌面、CLI 和构建，记录主力机与闲置机开销、长会话、手机补拉及 24 小时稳定性。</span></label><label><input type="checkbox"/><span><b>收益</b> 对比单机与多机交付时间、费用、审查时间和返工率，确认并行确有收益。</span></label></div><h2 id="s9">09　来源与核验范围</h2><p>取证日按主力机本地日期为 2026-12-21。版本与合入日期沿用上游标记。Context7 当时配额已用尽，技术核验直接取自上游仓库、发行标签、官方文档和本地命令帮助。两份模型草稿中的未经证实信息未当成验收结果。下列链接需联网打开。</p><div id="sources"><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/README.md" rel="noopener noreferrer" target="_blank"><b>P1</b> paseo · 客户端、私网和工作区</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/LICENSE" rel="noopener noreferrer" target="_blank"><b>P2</b> paseo · Apache 2.0 及第三方声明</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/docs/connected-hosts.md" rel="noopener noreferrer" target="_blank"><b>P3</b> paseo · 单跳、授权、跨机调用与未知结果</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/plugins/reference.md" rel="noopener noreferrer" target="_blank"><b>P4</b> paseo · 移动端插件、跨主机 API、RPC</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/sdk/agents.md" rel="noopener noreferrer" target="_blank"><b>P5</b> paseo · Agent 标签、等待与超时</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/sdk/events.md" rel="noopener noreferrer" target="_blank"><b>P6</b> paseo · 快照与重连事件</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/server/src/server/connected-hosts/hosts.e2e.test.ts" rel="noopener noreferrer" target="_blank"><b>P7</b> paseo · 路由、授权与派工测试</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/server/src/server/agent/host-operations/index.ts" rel="noopener noreferrer" target="_blank"><b>P8</b> paseo · 发布版远程观察逻辑</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/server/src/server/agent/import-sessions.ts" rel="noopener noreferrer" target="_blank"><b>P9</b> paseo · 导入、去重与 provider 会话</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/app/e2e/browser/import-session.opencode.real.spec.ts" rel="noopener noreferrer" target="_blank"><b>P10</b> paseo · 浏览器 OpenCode 导入测试</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/hub/self-hosting/index.md" rel="noopener noreferrer" target="_blank"><b>P11</b> paseo · 本地 Hub 与 PGlite</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/docs/hub.md" rel="noopener noreferrer" target="_blank"><b>P12</b> paseo · 连接模型与执行权</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/sdk/reference.md" rel="noopener noreferrer" target="_blank"><b>P13</b> paseo · SDK 接口边界</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/packages/app/src/git/merge-capability.ts" rel="noopener noreferrer" target="_blank"><b>P14</b> paseo · 合并能力判断</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/supported-providers/opencode.md" rel="noopener noreferrer" target="_blank"><b>P15</b> paseo · OpenCode 版本及模式</a><a href="https://github.com/getpaseo/paseo/blob/v0.22.1/public-docs/sdk/workspaces.md" rel="noopener noreferrer" target="_blank"><b>P16</b> paseo · 工作区操作</a><a href="https://github.com/getpaseo/paseo/issues/14167" rel="noopener noreferrer" target="_blank"><b>P17</b> Paseo · 断链缺陷及复现环境</a><a href="https://github.com/getpaseo/paseo/pull/14168" rel="noopener noreferrer" target="_blank"><b>P18</b> Paseo · 修复与上游回归结论</a><a href="https://github.com/getpaseo/paseo/releases/tag/v0.22.1" rel="noopener noreferrer" target="_blank"><b>P19</b> Paseo · 稳定版本记录</a><a href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/remote-access.md" rel="noopener noreferrer" target="_blank"><b>T1</b> t3code · 直连、路由、配对及负载均衡</a><a href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/subagents.md" rel="noopener noreferrer" target="_blank"><b>T2</b> t3code · 跨机委派与权限</a><a href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/welcome-page.md" rel="noopener noreferrer" target="_blank"><b>T3</b> t3code · 导入范围与保真度</a><a href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/background-service.md" rel="noopener noreferrer" target="_blank"><b>T4</b> t3code · 后台运行与 Windows 登录限制</a><a href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/internals/01_architecture.md" rel="noopener noreferrer" target="_blank"><b>T5</b> t3code · 回执、事务与副作用</a><a href="https://github.com/pingdotgg/t3code/blob/v0.1.17/docs/user/workflows.md" rel="noopener noreferrer" target="_blank"><b>T6</b> t3code · 实验性工作流与检查点</a><a href="https://github.com/pingdotgg/t3code/blob/v0.1.17/apps/mobile/src/features/pull-requests/PullRequestMergeControls.tsx" rel="noopener noreferrer" target="_blank"><b>T7</b> t3code · 移动合并界面</a><a href="https://github.com/pingdotgg/t3code/blob/v0.1.17/apps/server/src/orchestration-v2/DelegateLaunches.ts" rel="noopener noreferrer" target="_blank"><b>T8</b> t3code · 执行器委派</a><a href="https://github.com/pingdotgg/t3code/blob/v0.1.17/README.md" rel="noopener noreferrer" target="_blank"><b>T9</b> t3code · 桌面与移动发行形态</a><a href="https://github.com/pingdotgg/t3code/blob/v0.1.17/LICENSE" rel="noopener noreferrer" target="_blank"><b>T10</b> t3code · 许可</a><a href="https://github.com/tiann/hapi/blob/v0.37.3/docs/guide/peer-sessions.md" rel="noopener noreferrer" target="_blank"><b>H1</b> hapi · Hub 回执、权限、worktree 与跨机派工</a><a href="https://github.com/tiann/hapi/blob/v0.37.3/docs/guide/import-local-sessions.md" rel="noopener noreferrer" target="_blank"><b>H2</b> hapi · 五种导入与并发写风险</a><a href="https://github.com/tiann/hapi/blob/v0.37.3/docs/guide/native-apps.md" rel="noopener noreferrer" target="_blank"><b>H3</b> hapi · Android 实际能力</a><a href="https://github.com/tiann/hapi/blob/v0.37.3/cli/src/commands/spawnPeer.ts" rel="noopener noreferrer" target="_blank"><b>H4</b> hapi · CLI 参数校验</a><a href="https://github.com/tiann/hapi/blob/v0.37.3/README.md" rel="noopener noreferrer" target="_blank"><b>H5</b> hapi · 架构和分发</a><a href="https://github.com/tiann/hapi/blob/v0.37.3/LICENSE" rel="noopener noreferrer" target="_blank"><b>H6</b> hapi · 许可</a><a href="https://github.com/slopus/happy/blob/e99406217f7bdff834648e60af32724802dbb5b9/README.md" rel="noopener noreferrer" target="_blank"><b>Y1</b> happy · 客户端与分仓关系</a><a href="https://github.com/slopus/happy/blob/e99406217f7bdff834648e60af32724802dbb5b9/packages/happy-android/app/src/main/kotlin/com/slopus/happy/sync/MachineOps.kt" rel="noopener noreferrer" target="_blank"><b>Y2</b> happy · Android 指定节点 RPC</a><a href="https://github.com/slopus/happy/blob/e99406217f7bdff834648e60af32724802dbb5b9/LICENSE" rel="noopener noreferrer" target="_blank"><b>Y3</b> happy · 许可</a><a href="https://github.com/slopus/happy-agent/blob/v2026.12.4/docs/recipe/peer-messaging.md" rel="noopener noreferrer" target="_blank"><b>Y4</b> Happy Agent · 显式点对点通信与丢失确认</a><a href="https://github.com/slopus/happy-agent/blob/v2026.12.4/LICENSE" rel="noopener noreferrer" target="_blank"><b>Y5</b> Happy Agent · 许可</a><a href="https://github.com/M0xoo/wisp/blob/490cf71c3c36e9a2f738dd86f6cc9455c32ba9fe/README.md" rel="noopener noreferrer" target="_blank"><b>W1</b> wisp · 桌面端、Alpha 阶段和手机计划</a><a href="https://github.com/M0xoo/wisp/blob/490cf71c3c36e9a2f738dd86f6cc9455c32ba9fe/docs/adr/0059-a-delegate-on-another-machine-works-on-a-copy.md" rel="noopener noreferrer" target="_blank"><b>W2</b> wisp · ADR 0059 跨机副本与补丁</a><a href="https://github.com/M0xoo/wisp/blob/490cf71c3c36e9a2f738dd86f6cc9455c32ba9fe/LICENSE" rel="noopener noreferrer" target="_blank"><b>W3</b> wisp · 许可</a><a href="https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md" rel="noopener noreferrer" target="_blank"><b>V1</b> vibe-kanban · 工作区与自托管</a><a href="https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/crates/worktree-manager/Cargo.toml" rel="noopener noreferrer" target="_blank"><b>V2</b> vibe-kanban · 内部 Git、utils 与运行时依赖</a><a href="https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/LICENSE" rel="noopener noreferrer" target="_blank"><b>V3</b> vibe-kanban · 许可</a><a href="https://www.vibekanban.com/blog/shutdown" rel="noopener noreferrer" target="_blank"><b>V4</b> Bloop · 项目交接公告</a><a href="https://tailscale.com/kb/1257/connection-types" rel="noopener noreferrer" target="_blank"><b>N1</b> Tailscale · 直连与中继路径</a><a href="https://tailscale.com/kb/1312/serve" rel="noopener noreferrer" target="_blank"><b>N2</b> Tailscale · 私网 Serve</a><a href="https://git-scm.com/docs/git-worktree" rel="noopener noreferrer" target="_blank"><b>G1</b> Git · worktree 与共享引用</a></div><a id="toplink" href="#top">返回目录 ↑</a></main><script>
+const boxes=[...document.querySelectorAll('#tests input')];const count=()=>document.querySelector('output').textContent=boxes.filter(b=>b.checked).length+' / '+boxes.length;
+boxes.forEach(b=>b.addEventListener('change',count));document.getElementById('reset').onclick=()=>{if(!boxes.some(b=>b.checked)||confirm('清空当前勾选记录？')){boxes.forEach(b=>b.checked=false);count()}};
+document.getElementById('save').onclick=()=>{const text=[document.getElementById('name').value||'多机协作验收',new Date().toLocaleString(),...boxes.map(b=>(b.checked?'[通过] ':'[待验] ')+b.parentElement.innerText)].join(String.fromCharCode(10));const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([String.fromCharCode(65279),text],{type:'text/plain;charset=utf-8'}));a.download='agent-checks-'+Date.now()+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)};count();
+</script></html>

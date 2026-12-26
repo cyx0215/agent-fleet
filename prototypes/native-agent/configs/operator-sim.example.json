@@ -1,0 +1,15 @@
+{
+  "_notes": [
+    "AI 模拟人工决策操作者示例配置（默认在协调器侧关闭 enableSimulatedHuman，需显式开启后才可调用 decide）。",
+    "此身份仅用于第三单受控实验的 ai_simulator 决定，绝不等同于真实人工审批（无权执行 approve_delivery/approve_merge）。",
+    "凭据通过 tokenEnv 引用环境变量名，绝不将真实 token 写入配置或仓库。"
+  ],
+  "actorId": "operator-sim",
+  "actorType": "ai_simulator",
+  "projectId": "agent-fleet-proto",
+  "coordinatorUrl": "http://127.0.0.1:18480",
+  "transportSecurity": null,
+  "tokenEnv": "FLEET_OPERATOR_SIM_TOKEN",
+  "defaultMode": "ai_simulator",
+  "allowSimulatedDecision": false
+}

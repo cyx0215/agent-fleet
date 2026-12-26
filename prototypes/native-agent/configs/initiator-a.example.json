@@ -1,0 +1,16 @@
+{
+  "_notes": [
+    "发起端 A 示例配置（用于 fleet-cli.mjs 与独立目录运行）。",
+    "仅持有普通 Agent 权限，严禁配置 approve_delivery、approve_merge、run_arbitrary_command 或 resolve_simulated_decision。",
+    "跨机时将 coordinatorUrl 指向 SSH 隧道映射的本机回环地址（如 http://127.0.0.1:18480），或配置 HTTPS / 显式 transportSecurity。",
+    "Windows 示例 repoDir=./initiator-a-run/repo；Linux 示例 repoDir=/var/lib/agent-fleet/initiator-a/repo。"
+  ],
+  "actorId": "initiator-a",
+  "projectId": "agent-fleet-proto",
+  "coordinatorUrl": "http://127.0.0.1:18480",
+  "transportSecurity": null,
+  "tokenEnv": "FLEET_INITIATOR_TOKEN",
+  "runDir": "./initiator-a-run",
+  "repoDir": "./initiator-a-run/repo",
+  "allowedCleanupRoot": "./initiator-a-run"
+}

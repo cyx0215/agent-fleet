@@ -1,0 +1,536 @@
+﻿名称,仓库,网址,分组,目录标签,关键词
+Orca,stablyai/orca,https://www.onorca.dev/,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/iOS/Android', 'MCP', '30+ agents']","['安卓', 'Windows', '并行', '远程']"
+T3 Code,pingdotgg/t3code,https://t3.codes/,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Web/iOS/Android', 'MCP', 'ACP', '10+ agents']","['安卓', 'Windows', '并行', '远程']"
+Paseo,getpaseo/paseo,https://paseo.sh/,Desktop & multi-platform clients,"['Apache-2.0', 'Desktop/iOS/Android/Web/CLI', 'MCP', '7 agents']","['安卓', '并行', '自托管', '远程']"
+openwork,different-ai/openwork,https://github.com/different-ai/openwork,Desktop & multi-platform clients,"['MIT (ee/: source-available)', 'mac/Win/Linux', 'MCP', 'opencode']","['Windows', '自托管']"
+OpenBot,openbot-hub/openbot,https://openbot.run/,Desktop & multi-platform clients,"['PolyForm-NC-1.0.0', 'mac/Win/Linux', 'ACP', '12 agents']",['Windows']
+Paradev (formerly Superset),ParadevAI/Paradev,https://paradev.com/,Desktop & multi-platform clients,"['MIT', 'mac/Linux/iOS', 'MCP', '20+ agents']","['多机', '并行', '远程']"
+OpenChamber,openchamber/openchamber,https://openchamber.dev/,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Web/VS Code/iOS/Android', 'OpenCode']","['安卓', 'Windows', '远程']"
+Ekko Studio,EKKOLearnAI/ekko-studio,https://ekkostudio.xyz,Desktop & multi-platform clients,"['BSL-1.1→Apache-2.0', 'mac/Win/Linux/Web', '14 agents']","['Windows', '自托管']"
+Cindy,makecindy/cindy,https://cindy.app,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux/iOS/Android', 'MCP', 'Claude Code/Codex/Pi']","['安卓', 'Windows', '多机', '远程']"
+Munder Difflin,HarnessMD/munder-difflin,https://munderdiffl.in,Desktop & multi-platform clients,"['MIT (Pro: closed)', 'mac/Win/Linux', 'MCP', '12 agents']","['Windows', '协调']"
+Atlas,tryatlas/atlas,https://www.tryatlas.cc/,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux/CLI', '8 agents']",['Windows']
+ThinkRail,JetBrains/thinkrail,https://thinkrail.ai/,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', 'MCP', 'Pi']","['Windows', '并行']"
+PI-Desktop,vastsa/PI-Desktop,https://pi-docs.aiuo.net,Desktop & multi-platform clients,"['LGPL-3.0', 'mac/Win/Linux', 'MCP', 'Pi']",['Windows']
+iPolloWork,Devin-AXIS/iPolloWork,https://www.ipollo.ai/,Desktop & multi-platform clients,"['source-available', 'mac/Win/Linux', 'MCP', 'Codex/DeepSeek Harness/OpenCode']",['Windows']
+bb,get-bb/bb,https://getbb.app,Desktop & multi-platform clients,"['MIT', 'mac/Linux/Win/Web', 'ACP', 'Claude Code/Codex/Cursor/Pi']",['Windows']
+emdash,generalaction/emdash,https://emdash.com/,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', '10+ agents']","['Windows', '并行', '远程']"
+codeg,spacering-net/codeg,https://github.com/spacering-net/codeg,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux/iOS/Android/self-host', 'MCP', 'ACP', '20+ agents']","['安卓', 'Windows', '并行', '自托管', '远程', '协调']"
+ccgui (Desktop CC GUI),zhukunpenglinyutong/desktop-cc-gui,https://www.mossx.ai/download,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'ACP', '11 agents']",['Windows']
+MonoCode,hardbeat920/monocode,https://usemono.dev,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', '11 agents']","['Windows', '并行']"
+Cumora,yetone/cumora,https://cumora.ai,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Web/iOS', '10 agents']",['Windows']
+Clowder AI,zts212653/clowder-ai,https://github.com/zts212653/clowder-ai,Desktop & multi-platform clients,"['MIT', 'mac/Win/Web', 'MCP', 'Claude Code/Codex/Gemini CLI/OpenCode']",['Windows']
+CodexHost,BytePioneer-AI/codex-host,https://github.com/BytePioneer-AI/codex-host,Desktop & multi-platform clients,"['LGPL-3.0', 'mac/Win/Linux', '10+ agents']","['Windows', '并行', '远程']"
+Herdr app,herdrdev/herdr-app,https://herdr.dev,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', 'any CLI agent']","['Windows', '远程']"
+Morph Code,anymorph-ai/morph-code,https://github.com/anymorph-ai/morph-code,Desktop & multi-platform clients,"['MIT', 'mac', 'MCP', 'Antigravity/Claude Code/Codex']",['并行']
+Tutti,tutti-os/tutti,https://tutti.sh,Desktop & multi-platform clients,"['Apache-2.0 (VM: hosted)', 'mac/Win', 'Claude Code/Codex/Hermes']",['Windows']
+Zeron,zeronsh/zeron,https://zeron.sh,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/CLI', '8 agents']",['Windows']
+golutra,golutra/golutra,https://www.golutra.com,Desktop & multi-platform clients,"['BSL-1.1→GPL-2.0-or-later', 'mac/Win/Linux', '13+ agents']","['Windows', '并行', '协调']"
+Maestro,RunMaestro/Maestro,https://runmaestro.ai,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux', '7 agents']","['Windows', '并行']"
+CodeNomad,NeuralNomadsAI/CodeNomad,https://github.com/NeuralNomadsAI/CodeNomad,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Web', 'MCP', 'OpenCode']","['Windows', '并行', '远程']"
+Agent Teams AI,777genius/agent-teams-ai,https://agentteams.live/,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux', 'MCP', 'Claude Code/Codex/OpenCode/+4']",['Windows']
+nodeterm,eneskirca/nodeterm,https://nodeterm.dev,Desktop & multi-platform clients,"['BSL-1.1', 'mac/Linux/Win/iOS/self-host', '8 agents']","['Windows', '并行', '自托管']"
+ORG2,org2AI/ORG2,https://www.org2.ai/,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux', '20+ agents']",['Windows']
+Synara,Emanuele-web04/synara,https://trysynara.com,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'MCP', '8 agents']",['Windows']
+Sheprd,sheprd-labs/sheprd,https://sheprd.org,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux (+iOS beta)', 'any terminal agent']","['Windows', '并行', '远程']"
+Cate,0-AI-UG/cate,https://cate.cero-ai.com,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/iOS', 'any terminal agent']","['Windows', '并行', '远程']"
+Nimbalyst,Nimbalyst/nimbalyst,https://github.com/Nimbalyst/nimbalyst,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/iOS', 'MCP', 'Codex/Claude Code/+3']","['Windows', '并行']"
+QualityLayer,maxritter/qualitylayer,https://qualitylayer.dev,Desktop & multi-platform clients,"['proprietary', 'mac/Linux/Web/CLI', '8 agents']",[]
+Lody,LodyAI/Lody,https://lody.ai,Desktop & multi-platform clients,"['Apache-2.0', 'Desktop/Web/iOS/Android/CLI', 'ACP', 'Claude Code/Codex/Kimi/OpenCode']","['安卓', '多机', '并行', '远程', '协调']"
+Traycer,traycerai/traycer,https://traycer.ai,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', '19 agents']","['Windows', '并行']"
+Ghostex,maddada/Ghostex,https://ghostex.dev,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/iOS/Android', '20+ agents']","['安卓', 'Windows', '协调']"
+Routa,phodal/routa,https://phodal.github.io/routa/,Desktop & multi-platform clients,"['MIT', 'Desktop/Web/CLI', 'MCP', 'ACP', 'Claude Code/Codex/OpenCode + ACP']","['并行', '自托管']"
+CC Desk Tunnel,sun168567/cc-desk-tunnel,https://github.com/sun168567/cc-desk-tunnel,Desktop & multi-platform clients,"['Apache-2.0', 'Win/Linux server/CLI', 'Claude Code']","['Windows', '远程']"
+OpenCove,DeadWaveWave/opencove,https://github.com/DeadWaveWave/opencove,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'Claude Code/Codex']",['Windows']
+PandaCode,aicodeking/pandacode,https://github.com/aicodeking/pandacode,Desktop & multi-platform clients,"['MIT (+attribution)', 'mac/Win/Linux/iOS', 'MCP', 'ACP', '15+ agents']",['Windows']
+Waku,egoist/waku,https://waku.sh,Desktop & multi-platform clients,"['GPL-3.0', 'mac/Win/Linux', '9 agents']",['Windows']
+OpenHarness,autonomous-ai/openharness,https://www.autonomous.ai/harness,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', '14 agents']",['Windows']
+Grok App,RongleCat/grok-app,https://grok-app.com,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'ACP', 'Grok Build']","['Windows', '并行']"
+pi-gui,minghinmatthewlam/pi-gui,https://www.pi-gui.com/,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'Pi']","['Windows', '并行']"
+Meldwork,Ryder-Sun/Meldwork,https://ryder-sun.github.io/Meldwork/,Desktop & multi-platform clients,"['Apache-2.0', 'mac', '7 agents']",[]
+Infinitary,infinitary-labs/infinitary-apps,https://getinfinitary.com,Desktop & multi-platform clients,"['MIT', 'mac/Linux/Win', 'MCP', 'Claude Code/Codex/Antigravity/Pi']",['Windows']
+Kero,egoist/kero,https://kero.sh,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'any terminal agent']","['Windows', '多机', '远程']"
+jean,coollabsio/jean,https://github.com/coollabsio/jean,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux/Web', 'MCP', '10 agents']","['Windows', '并行', '远程']"
+Cline (Kanban),cline/kanban,https://cline.bot/,Desktop & multi-platform clients,"['Apache-2.0', 'CLI/Web', 'auto-detected agents']",['并行']
+Kettu,KettuAI/Kettu,https://www.kettu.sh/,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux/Web/iOS/Android', '48 agents']","['安卓', 'Windows', '并行', '远程']"
+Vibeyard,elirantutia/vibeyard,https://github.com/elirantutia/vibeyard,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'Claude Code/Codex/Gemini CLI']","['Windows', '并行']"
+Orbital,zqiren/Orbital,https://orbital.top/,Desktop & multi-platform clients,"['GPL-3.0', 'Win/mac', 'MCP', '7+ agents']","['Windows', '协调']"
+Antumi,flyhero/antumi,https://github.com/flyhero/antumi,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', 'ACP', '10 agents']",['Windows']
+PiDeck,ayuayue/PiDeck,https://pideck.caoayu.top,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'Pi/DeepSeek Harness']",['Windows']
+Alethe,Kc1t/alethe-agents,https://alethe-agents.kc1t.com/,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux', 'MCP', '7 agents']","['Windows', '远程']"
+Parallel Code,johannesjo/parallel-code,https://github.com/johannesjo/parallel-code,Desktop & multi-platform clients,"['MIT', 'mac/Linux', 'Claude Code/Codex/OpenCode/+2']","['并行', '远程', '协调']"
+BaoCode,baocode-dev/baocode,https://baocode.dev,Desktop & multi-platform clients,"['GPL-3.0', 'mac/Win/Linux', 'Claude Code']",['Windows']
+FanBox,alchaincyf/fanbox,https://github.com/alchaincyf/fanbox,Desktop & multi-platform clients,"['MIT', 'mac', 'any terminal agent']",[]
+AgentCraft,blendi-remade/agentcraft,https://github.com/blendi-remade/agentcraft,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'Claude (Agent SDK)/Codex']","['Windows', '并行']"
+RepoPrompt CE,repoprompt/repoprompt-ce,https://repoprompt.com,Desktop & multi-platform clients,"['Apache-2.0', 'mac', 'MCP', 'CLI agents']",['协调']
+Timon,ai-timon/timon,https://timon-ai.com,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux', 'ACP', 'Claude Code/Codex/OpenCode/Pi']",['Windows']
+WeSight,freestylefly/wesight,https://wesight.ai,Desktop & multi-platform clients,"['MIT', 'mac/Win', '8 agents']",['Windows']
+GooeyPi,am-will/gooey-pi,https://github.com/am-will/gooey-pi,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'Pi/OMP/Prime Agent']",['Windows']
+Mr. Mak Workspace,witnesstodark/mr-mak-workspace,https://github.com/witnesstodark/mr-mak-workspace,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', '5 agents']","['Windows', '远程']"
+Diffity,nilbuild/diffity,https://diffity.com,Desktop & multi-platform clients,"['MIT', 'mac/Linux', 'MCP', 'Claude Code/Codex/OpenCode/Pi']",[]
+AI Maestro,23blocks-OS/ai-maestro,https://github.com/23blocks-OS/ai-maestro,Desktop & multi-platform clients,"['MIT', 'mac/Linux/Win(WSL2)/Web/CLI', 'Claude Code/Codex/Grok/+3']","['Windows', '多机', '远程']"
+Pier,runloom/pier,https://pier.codes,Desktop & multi-platform clients,"['AGPL-3.0', 'mac', 'Claude Code/Codex/OpenCode']",['并行']
+CLI-Manager,dark-hxx/CLI-Manager,https://cli-manager.github.io/,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux', 'reads 11 agents', 'Claude Code/Codex']","['Windows', '并行', '远程']"
+NeverWrite,jsgrrchg/NeverWrite,https://neverwrite.app/,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', 'ACP', '6 agents']",['Windows']
+Orb,Th0rgal/orb,https://orb.thomas.md,Desktop & multi-platform clients,"['no license', 'mac/iOS/self-host', 'MCP', '8 agents']","['自托管', '远程']"
+TaroBird,cloveric/tarobird,https://github.com/cloveric/tarobird,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/iOS/self-host', '5 agents']","['Windows', '自托管']"
+TasteCode,Leonxlnx/tastecode,https://tastecode.dev,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win', 'Claude Code/Codex/Grok']",['Windows']
+Minke,lencx/Minke,https://github.com/lencx/Minke,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux/Web', 'DeepSeek Harness']","['Windows', '远程']"
+Kivio,kivio-app/kivio,https://kivio-desktop.xyz,Desktop & multi-platform clients,"['GPL-3.0', 'mac/Win', 'MCP', '10 agents']","['Windows', '并行', '协调']"
+kooky,iAmCorey/kooky,https://github.com/iAmCorey/kooky,Desktop & multi-platform clients,"['MIT', 'mac', '15 agents']","['并行', '远程']"
+Runner,yicheng47/runner,https://runnersh.dev/,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'MCP', 'Claude Code/Codex/Copilot/Pi/+1']","['Windows', '远程']"
+Beluga,beluga-labs/beluga,https://github.com/beluga-labs/beluga,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Web/Android', 'Claude Code']","['安卓', 'Windows', '并行', '远程']"
+MyAgents,hAcKlyc/MyAgents,https://myagents.io/,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win', 'Claude Code/DeepSeek Harness/Codex']",['Windows']
+49 Agents IDE,49-Agents/49-IDE,https://49agents.com,Desktop & multi-platform clients,"['BSL-1.1→MIT', 'mac/Web/self-host', 'any CLI agent']",['自托管']
+diri,cristicretu/diri,https://diri.sh,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Linux', 'MCP', '22 agents']","['并行', '远程']"
+openteams,openteams-lab/openteams,https://openteams-lab.com,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux/Web', '16 agents']","['Windows', '并行']"
+Percho,Jaxton07/percho,https://www.percho.org/,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'Pi']",['Windows']
+CC-Panes,wuxiran/cc-pane,https://github.com/wuxiran/cc-pane,Desktop & multi-platform clients,"['GPL-3.0', 'mac/Win/Linux', 'MCP', 'Claude Code/Codex+']","['Windows', '远程', '协调']"
+Vicoa,vicoa-ai/vicoa,https://vicoa.ai,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux/iOS/Android', 'ACP', '40+ agents']","['安卓', 'Windows', '多机', '自托管', '远程']"
+ACRYL,acryldev/acryl,https://acryl.dev,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Web/TUI', 'ACP', '33 agents']",['Windows']
+Tucano,eduwxyz/tucano,https://tucano.sh,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', '8 agents']",['Windows']
+Gemini CLI Desktop,Piebald-AI/gemini-cli-desktop,https://github.com/Piebald-AI/gemini-cli-desktop,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Web', 'MCP', 'Gemini CLI/Qwen Code']",['Windows']
+Better Agent Terminal,tony1223/better-agent-terminal,https://github.com/tony1223/better-agent-terminal,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/iOS/Android', 'Claude Code/Codex']","['安卓', 'Windows', '远程']"
+Intent,intent-hq/intent,https://intentapp.dev,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', 'Claude Code/Codex/Cursor/OpenCode']","['Windows', '并行']"
+Agent Workspace,Flitternie/agent-workspace,https://agentmaxxing.cc/,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win', 'ACP', 'Claude Code/Codex/Antigravity/OpenCode']","['Windows', '并行', '远程']"
+Chief,hupao-creator/Chief,https://github.com/hupao-creator/Chief,Desktop & multi-platform clients,"['Apache-2.0', 'mac', 'Claude Code/Codex/OpenCode/Pi']",[]
+Agentbox (savannahfeder),savannahfeder/agentbox,https://agentbox.ac,Desktop & multi-platform clients,"['GPL-3.0', 'mac/Win/Linux/Web', 'Claude Code/Codex']","['Windows', '并行']"
+Pi Desktop,FaqFirebase/pi-desktop,https://pi-desktop.com,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', 'Pi/oh-my-pi']","['Windows', '并行']"
+PR Cockpit,taovc/pr-cockpit,https://github.com/taovc/pr-cockpit,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Web', 'Claude Code/Codex']","['Windows', '并行']"
+Hive (morapelker),morapelker/hive,https://hive-ai.dev,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'Claude Code/OpenCode/Codex']","['Windows', '并行']"
+wmux,openwong2kim/wmux,https://wmux.app,Desktop & multi-platform clients,"['MIT', 'Win/mac/iOS', 'MCP', 'Claude Code/Codex/Gemini/+any CLI']",['Windows']
+Frame,kaanozhan/Frame,https://frame.cool,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', 'Claude Code/Codex/Gemini CLI']","['Windows', '远程']"
+PlanWeave,GaosCode/PlanWeave,https://github.com/GaosCode/PlanWeave,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/CLI', 'MCP', '6 agents']",['Windows']
+TOKENICODE,yiliqi78/TOKENICODE,https://github.com/yiliqi78/TOKENICODE,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', 'MCP', 'Claude Code']",['Windows']
+pi Desktop (justhil),justhil/pi-app,https://github.com/justhil/pi-app,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Android', 'Pi']","['安卓', 'Windows']"
+Troupe (gnoviawan),gnoviawan/troupe,https://usetroupe.dev/,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'ACP', 'ACP agents']","['Windows', '并行', '远程']"
+MacCode,samuelfaj/MacCode,https://maccode.app/,Desktop & multi-platform clients,"['MIT (iOS app: closed)', 'mac/iOS', 'Codex/Claude Code/Grok']","['并行', '远程']"
+Vibex,vibex-ai/vibex,https://vibex.peatboy.com,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux/iOS/Android/TUI/self-host', 'ACP', '16+ agents']","['安卓', 'Windows', '并行', '自托管', '远程', '协调']"
+Pi-Harness,wangmiaozero/pi-harness,https://wangmiaozero.github.io/pi-harness-website/,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux', 'MCP', 'Pi']","['Windows', '并行']"
+VelaTerm,vlinx-io/VelaTerm,https://velaterm.com,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Web/iOS/Android', '8+ agents']","['安卓', 'Windows', '远程']"
+Pi Agent Desktop (DLYZZT),DLYZZT/pi-desktop,https://pi-desktop.app,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', 'MCP', 'Pi']",['Windows']
+Up.computer,krl-gr/upcomputer,https://up.computer,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'ACP', '7+ agents']",['Windows']
+The Pair,timwuhaotian/the-pair,https://apps.timwuhaotian.dev/,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', '10 agents']",['Windows']
+Clarc,ttnear/Clarc,https://github.com/ttnear/Clarc,Desktop & multi-platform clients,"['Apache-2.0', 'mac', 'Claude Code/Codex']","['Windows', '并行']"
+Nami,mrdainami/nami,https://nami.dainami.ai,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win', '7+ agents']",['Windows']
+Hermes IDE,hermes-hq/hermes-ide,https://hermes-ide.com,Desktop & multi-platform clients,"['BSL-1.1', 'mac/Win/Linux', 'Claude Code/Codex/Copilot/OpenCode/+']","['Windows', '并行']"
+Bloks,hamedgitty/bloks,https://bloks.dev,Desktop & multi-platform clients,"['FSL-1.1→MIT', 'mac/Win/Linux/iOS', '5+ agents']","['Windows', '远程']"
+Dorothy,Charlie85270/Dorothy,https://github.com/Charlie85270/Dorothy,Desktop & multi-platform clients,"['MIT', 'mac/Linux', 'MCP', 'Claude Code/Codex/Gemini/Grok']",[]
+chartr,rengwu/chartr,https://chartr.dev/,Desktop & multi-platform clients,"['GPL-3.0', 'mac/Linux', 'any CLI agent']",[]
+agentglass,SirAllap/agentglass,https://sirallap.github.io/agentglass/,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Android', 'Claude Code/Codex/Gemini CLI/OpenCode']","['安卓', 'Windows', '并行']"
+Termic,simion/termic,https://termic.dev,Desktop & multi-platform clients,"['AGPL-3.0', 'mac', '6 agents']",['并行']
+Pi Agent Desktop,Chasen-Liao/pi-agent-desktop,https://chasen-liao.github.io/pi-agent-desktop/,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'Pi']",['Windows']
+dev-3.0,h0x91b/dev-3.0,https://dev3.h0x91b.com/,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Linux/Win', '5 agents']","['Windows', '并行']"
+Codex Bridge,Fanch-hui/codex-bridge,https://github.com/Fanch-hui/codex-bridge,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', 'MCP', '7 agents']",['Windows']
+Shipyard,cosscom/shipyard,https://coss.com/shipyard,Desktop & multi-platform clients,"['MIT', 'mac/Linux daemon', 'Claude Code/Codex/Cursor/Pi']","['并行', '远程']"
+Cydonia,crabtalk/cydonia,https://cydonia.sh,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'MCP', 'ACP', '40+ agents']",['Windows']
+OMP Studio,the-snowpear/omp-studio,https://github.com/the-snowpear/omp-studio,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'MCP', 'omp']","['Windows', '并行', '远程']"
+Tessera,horang-labs/tessera,https://github.com/horang-labs/tessera,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux/Web', 'Claude Code/Codex/OpenCode']","['Windows', '并行', '远程']"
+no_human,no-human-ai/no_human,https://getnohuman.com,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/CLI', 'MCP', 'Claude Code/Codex']",['Windows']
+Gui,brijr/gui,https://usegui.com,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Linux', 'ACP', '13+ agents']",[]
+Flare,AlgoNoRhythm/Flare,https://github.com/AlgoNoRhythm/Flare,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'MCP', 'Claude Code/Codex/OpenCode']",['Windows']
+Harness,robzilla1738/harness-terminal,https://thebestterminal.com,Desktop & multi-platform clients,"['MIT', 'mac (+Linux daemon/CLI)', 'MCP', 'Claude Code/Codex/Cursor/+']",[]
+Ship Studio,ship-studio/ship-studio,https://www.ship.studio/,Desktop & multi-platform clients,"['MIT', 'mac/Win', 'Claude Code/Codex/OpenCode']",['Windows']
+iCode Workbench,icodehq/icode-workbench,https://icodehq.vercel.app/,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux', 'Claude Code/Codex/OpenCode']","['Windows', '并行']"
+SuperHQ,superhq-ai/superhq,https://desktop.superhq.ai/,Desktop & multi-platform clients,"['AGPL-3.0', 'mac', 'Claude Code/Codex/Pi']",[]
+Rovai,murray17/rovai-ai,https://rovai.dev/,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Web', 'Codex/Claude Code/Pi/+2']",['Windows']
+Sculptor,imbue-ai/sculptor,https://imbue.com/sculptor/,Desktop & multi-platform clients,"['MIT', 'mac/Linux', 'Claude Code/Pi/+any']","['并行', '远程']"
+Monet,zenolab124/monet,https://github.com/zenolab124/monet,Desktop & multi-platform clients,"['MIT', 'mac/Win', 'MCP', 'Claude Code/Codex']","['Windows', '并行']"
+Lanes,lanes-sh/app,https://lanes.sh,Desktop & multi-platform clients,"['closed-source', 'mac', 'MCP', 'Claude Code/Codex']",['并行']
+Dash,syv-ai/dash,https://github.com/syv-ai/dash,Desktop & multi-platform clients,"['MIT', 'mac/Linux', 'Claude Code']",['并行']
+Eido,tony3liu/eido,https://cairno.cn/eido/,Desktop & multi-platform clients,"['GPL-3.0', 'mac', 'Pi']",[]
+Pi GPUI,bytesbay/pi-gpui,https://pi-gpui.dev,Desktop & multi-platform clients,"['MIT', 'mac/Linux', 'Pi']",[]
+ThinkTerm,RoversX/ThinkTerm,https://closex.org/thinkterm/,Desktop & multi-platform clients,"['GPL-3.0', 'mac/Win/Linux/Web/TUI', '9 agents']","['Windows', '多机', '远程']"
+DeepSeekGUI,See-Sol-Lab/DeepSeekGUI,https://www.ailover-atlas.com/deepseekgui/,Desktop & multi-platform clients,"['PolyForm-Perimeter-1.0.1 (+MIT upstream)', 'Win/Linux', 'DeepSeek Harness']",['Windows']
+BagIdea Office,bagidea/bagidea-office,https://bagidea.github.io/bagidea-office/,Desktop & multi-platform clients,"['MIT', 'Win/mac/Linux', 'Claude Code']",['Windows']
+omp GUI,nornzach/oh-my-pi-gui,https://nornzach.github.io/oh-my-pi-gui/,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'oh-my-pi']","['Windows', '并行']"
+Agent Hub,ichikuruma22-star/agent-hub,https://ichikuruma22-star.github.io/agent-hub/,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Web/mobile', 'MCP', '25+ agents']","['Windows', '并行', '远程']"
+Threadbear,mikecann/threadbear,https://threadbear.mikecann.app,Desktop & multi-platform clients,"['MIT', 'mac/iOS', '5 agents']",['远程']
+Orgtree,Maurdekye/orgtree,https://github.com/Maurdekye/orgtree,Desktop & multi-platform clients,"['MIT', 'Win', 'Claude Code/Codex/Antigravity/Muse Code']",['Windows']
+Octopus,AIDotNet/Octopus,https://octoterm.si/en,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Android', 'ACP', '62 agents']","['安卓', 'Windows', '并行', '远程']"
+Conduit,lostintangent/conduit,https://trl.mx/conduit,Desktop & multi-platform clients,"['No license', 'mac', 'multi-agent']",['并行']
+Coffee CLI,edison7009/Coffee-CLI,https://coffeecli.com,Desktop & multi-platform clients,"['AGPL-3.0', 'mac/Win/Linux', 'ACP', '20+ agents']","['Windows', '远程']"
+myco,myco-ai/myco,https://myco.ing,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/iOS/Android/self-host', 'ACP', '19 agents']","['安卓', 'Windows', '自托管', '远程', '协调']"
+OpenPi,heyhuynhgiabuu/openpi,https://github.com/heyhuynhgiabuu/openpi,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'Pi']","['Windows', '协调']"
+RunJam,peintune/runjam,https://runjam.app,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux', 'Claude Code/Codex/Gemini CLI']",['Windows']
+Wisle,ChisaAlter/Wisle,https://github.com/ChisaAlter/Wisle,Desktop & multi-platform clients,"['MIT', 'Win/mac/Android', 'DeepSeek Harness']","['安卓', 'Windows']"
+PiChamber,RyderAsKing/PiChamber,https://pichamber.ryder.pro,Desktop & multi-platform clients,"['MIT', 'mac/Win/Linux/Web', 'Pi']","['Windows', '远程']"
+Workbench,proactive-agent/workbench,https://proactive-agent.org/workbench,Desktop & multi-platform clients,"['MIT', 'desktop', 'MCP', 'Claude Code']",['并行']
+Tempest,tempestai-dev/tempest,https://tempestai.dev,Desktop & multi-platform clients,"['Apache-2.0', 'mac/Win/Linux', '7+ agents']","['Windows', '并行']"
+Conductor,,https://www.conductor.build/,Desktop & multi-platform clients,"['closed-source', 'mac/iOS', 'MCP', 'Claude Code/Codex/Cursor/OpenCode']","['并行', '远程']"
+AgentsRoom,,https://agentsroom.dev/,Desktop & multi-platform clients,"['closed-source', 'mac/Win/Linux/iOS/Android', 'MCP', '27 agents']","['安卓', 'Windows', '并行', '远程']"
+JetBrains Air,,https://www.jetbrains.com/air/,Desktop & multi-platform clients,"['closed-source', 'mac/IDE/Web/CLI', 'ACP', 'MCP', '6+ agents']",['并行']
+Zenflow,,https://zencoder.ai/zenflow,Desktop & multi-platform clients,"['closed-source', 'Desktop', 'MCP', 'Claude Code/Codex/Gemini/Zencoder']",['并行']
+BAND for Developers,,https://band.ai/use-cases/band-desktop,Desktop & multi-platform clients,"['closed-source', 'mac/Win/Linux/CLI', 'Claude Code/Codex/Copilot/OpenCode']",['Windows']
+herdr,herdrdev/herdr,https://herdr.dev,Terminal & CLI orchestrators,"['Apache-2.0', 'mac/Linux/Win/TUI', 'multi-agent']","['Windows', '多机']"
+cmux,manaflow-ai/cmux,https://cmux.com/,Terminal & CLI orchestrators,"['GPL-3.0', 'mac (+iOS beta)', 'any terminal agent']","['并行', '远程']"
+Gas Town,gastownhall/gastown,https://github.com/gastownhall/gastown,Terminal & CLI orchestrators,"['MIT', 'CLI/TUI/Web', '11 agents']",['并行']
+Orchestrator,OrchestratorInc/agent-orchestrator,https://orchestrator.inc/,Terminal & CLI orchestrators,"['Apache-2.0', 'mac/Win/Linux/iOS/Android', '35+ agents']","['安卓', 'Windows', '并行', '远程']"
+Omnigent,omnigent-ai/omnigent,https://github.com/omnigent-ai/omnigent,Terminal & CLI orchestrators,"['Apache-2.0', 'mac/Linux/Win/CLI/Web', 'MCP', 'ACP', '16+ agents']","['Windows', '远程']"
+ralph-claude-code,frankbria/ralph-claude-code,https://github.com/frankbria/ralph-claude-code,Terminal & CLI orchestrators,"['MIT', 'CLI', 'Claude Code']",[]
+OpenRig,mvschwarz/openrig,https://openrig.dev,Terminal & CLI orchestrators,"['Apache-2.0', 'CLI/TUI', 'Claude Code/Codex/Pi']",['协调']
+Claude Squad,smtg-ai/claude-squad,https://smtg-ai.github.io/claude-squad/,Terminal & CLI orchestrators,"['AGPL-3.0', 'mac/Linux/TUI', 'Claude Code/Codex/Gemini/Aider']",['并行']
+Agent Autoloop,KKKKhazix/agent-autoloop,https://github.com/KKKKhazix/agent-autoloop,Terminal & CLI orchestrators,"['MIT', 'mac/Win/Linux/CLI', 'Claude Code/Codex']",['Windows']
+TUIOS,Gaurav-Gosain/tuios,https://tuios.dev,Terminal & CLI orchestrators,"['MIT', 'CLI/TUI', 'MCP', 'ACP', '19 agents']","['Windows', '并行']"
+LoopX,loopx-project/loopx,https://loopx-project.github.io/loopx/,Terminal & CLI orchestrators,"['Apache-2.0', 'CLI/Web', 'Codex/Claude Code']",[]
+DevSpace,Waishnav/devspace,https://devspace.run,Terminal & CLI orchestrators,"['MIT', 'CLI', 'MCP', '7 agents']","['并行', '协调']"
+Agent of Empires,agent-of-empires/agent-of-empires,https://github.com/agent-of-empires/agent-of-empires,Terminal & CLI orchestrators,"['MIT', 'mac/Linux/TUI/Web', 'ACP', '13 agents']","['并行', '远程']"
+gnhf,kunchenguid/gnhf,https://github.com/kunchenguid/gnhf,Terminal & CLI orchestrators,"['MIT', 'mac/Linux/Win/CLI', 'ACP', '7 agents']","['Windows', '并行']"
+Pebrel,Kuddev/pebrel,https://pebrel.com,Terminal & CLI orchestrators,"['GPL-3.0', 'mac/Win/Linux', 'Claude Code/Codex']","['Windows', '远程']"
+Claude Codex Bridge,SeemSeam/claude_codex_bridge,https://github.com/SeemSeam/claude_codex_bridge,Terminal & CLI orchestrators,"['AGPL-3.0', 'mac/Linux/Win (beta)/Android', '16 agents']","['安卓', 'Windows', '远程']"
+acpx,openclaw/acpx,https://acpx.sh,Terminal & CLI orchestrators,"['MIT', 'CLI', 'ACP', '30 agents']",[]
+Ralph Orchestrator,mikeyobrien/ralph-orchestrator,https://mikeyobrien.github.io/ralph-orchestrator/,Terminal & CLI orchestrators,"['MIT', 'CLI/Web', 'MCP', '11 agents']",['协调']
+workmux,raine/workmux,https://workmux.dev/,Terminal & CLI orchestrators,"['MIT', 'CLI/TUI', '7 agents']","['Windows', '并行']"
+CompozyOS,compozy/compozy,https://compozy.com,Terminal & CLI orchestrators,"['MIT', 'CLI/Web', 'MCP', 'ACP', 'Claude Code/Codex/Cursor']",[]
+Muxy,muxy-app/muxy,https://muxy.app,Terminal & CLI orchestrators,"['Apache-2.0', 'mac/Win/Linux/iOS/Android/CLI', '13 agents']","['安卓', 'Windows', '并行', '远程']"
+Supacode,supabitapp/supacode,https://supacode.sh/,Terminal & CLI orchestrators,"['FSL→Apache-2.0', 'mac', '50+ agents']","['并行', '远程']"
+zeroshot,the-open-engine/zeroshot,https://github.com/the-open-engine/zeroshot,Terminal & CLI orchestrators,"['MIT', 'CLI', '6 agents']",[]
+Intelligent Terminal,microsoft/intelligent-terminal,https://github.com/microsoft/intelligent-terminal,Terminal & CLI orchestrators,"['MIT', 'Win', 'ACP', 'ACP agents']",['Windows']
+Scion,GoogleCloudPlatform/scion,https://googlecloudplatform.github.io/scion/,Terminal & CLI orchestrators,"['Apache-2.0', 'mac/Linux/CLI/Web/Cloud', 'Claude Code/Antigravity/Codex/OpenCode']","['并行', '协调']"
+CLI Agent Orchestrator,awslabs/cli-agent-orchestrator,https://github.com/awslabs/cli-agent-orchestrator,Terminal & CLI orchestrators,"['Apache-2.0', 'CLI/Web', 'MCP', '12 agents']",[]
+Reason Network,reason-machines/reason-network,https://reasonmachines.com,Terminal & CLI orchestrators,"['Apache-2.0', 'CLI', 'MCP', '11 agents']",[]
+agtx,fynnfluegge/agtx,https://github.com/fynnfluegge/agtx,Terminal & CLI orchestrators,"['Apache-2.0', 'CLI/TUI', 'MCP', '9 agents']","['并行', '远程', '协调']"
+AI DevKit,codeaholicguy/ai-devkit,https://ai-devkit.com,Terminal & CLI orchestrators,"['Apache-2.0', 'CLI/TUI', 'MCP', '8+ agents']",[]
+tty7,l0ng-ai/tty7,https://tty7.io,Terminal & CLI orchestrators,"['Apache-2.0', 'mac/Win/Linux', 'Claude Code/Codex']",['Windows']
+TAKT,nrslib/takt,https://github.com/nrslib/takt,Terminal & CLI orchestrators,"['MIT', 'CLI', '8 agents']",['并行']
+AgentFlow (agentenv),agentenv/agentflow,https://github.com/agentenv/agentflow,Terminal & CLI orchestrators,"['MIT', 'CLI/Web', 'Codex/Claude Code/Kimi/Pi']","['并行', '远程']"
+Agent Deck,asheshgoplani/agent-deck,https://github.com/asheshgoplani/agent-deck,Terminal & CLI orchestrators,"['MIT', 'mac/Linux/TUI/Web', 'MCP', '13 agents']",['并行']
+Continuous Claude,AnandChowdhary/continuous-claude,https://github.com/AnandChowdhary/continuous-claude,Terminal & CLI orchestrators,"['MIT', 'CLI', 'Claude Code/Codex']",[]
+CCCC,ChesterRa/cccc,https://cccc.sh/,Terminal & CLI orchestrators,"['Apache-2.0', 'CLI/TUI/Web', 'MCP', 'Claude Code/Codex/Pi/OpenCode']",[]
+CCManager,kbwo/ccmanager,https://github.com/kbwo/ccmanager,Terminal & CLI orchestrators,"['MIT', 'CLI/TUI', '8 agents']",['并行']
+Bernstein,sipyourdrink-ltd/bernstein,https://bernstein.run/,Terminal & CLI orchestrators,"['Apache-2.0', 'CLI/Web/VS Code/Cloud', 'MCP', '50+ agents']",['并行']
+Sidecar,marcus/sidecar,https://github.com/marcus/sidecar,Terminal & CLI orchestrators,"['MIT', 'TUI/mac/Linux/WSL', '6+ agents']",['并行']
+Squadra,dagoSte/squadra,https://github.com/dagoSte/squadra,Terminal & CLI orchestrators,"['MIT', 'mac/CLI', 'Claude Code/Codex/Cursor']","['Windows', '协调']"
+Luvus,RizRiyz/luvus,https://luvus.dev,Terminal & CLI orchestrators,"['Apache-2.0', 'mac/Linux/Win/TUI', '5+ agents']","['Windows', '并行']"
+Citadel,SethGammon/Citadel,https://github.com/SethGammon/Citadel,Terminal & CLI orchestrators,"['MIT', 'CLI', 'Claude Code/Codex']","['多机', '并行']"
+claude_code_agent_farm,Dicklesworthstone/claude_code_agent_farm,https://github.com/Dicklesworthstone/claude_code_agent_farm,Terminal & CLI orchestrators,"['MIT (+rider)', 'CLI/TUI', 'Claude Code']","['并行', '协调']"
+agterm,umputun/agterm,https://agterm.com,Terminal & CLI orchestrators,"['MIT', 'mac', 'any terminal agent']",[]
+fractal,plasma-ai/fractal,https://docs.plasma.ai/fractal,Terminal & CLI orchestrators,"['Apache-2.0', 'CLI/TUI', '5 agents']",['并行']
+agent-manager,wainmann/agent-manager,https://agent-manager.dev,Terminal & CLI orchestrators,"['Apache-2.0', 'mac/Linux/Win/TUI', 'MCP', '13 agents']","['Windows', '并行']"
+Pane,greenfield-inc/Pane,https://github.com/greenfield-inc/Pane,Terminal & CLI orchestrators,"['AGPL-3.0', 'mac/Win/Linux/Web/mobile', 'MCP', 'any CLI agent']","['Windows', '并行', '自托管', '远程']"
+Horizon,peters/horizon,https://github.com/peters/horizon,Terminal & CLI orchestrators,"['MIT', 'Linux/mac', 'MCP', '7 agents']",['远程']
+Termio,termio-sh/termio,https://www.termio.sh/,Terminal & CLI orchestrators,"['MIT', 'mac (+iOS beta)', '9+ agents']","['并行', '远程']"
+hcom,aannoo/hcom,https://github.com/aannoo/hcom,Terminal & CLI orchestrators,"['MIT', 'mac/Linux/Win/CLI/TUI', '14 agents']",['Windows']
+Prowl,onevcat/Prowl,https://prowl.cat/,Terminal & CLI orchestrators,"['FSL-1.1→Apache-2.0', 'mac', '15 agents']","['并行', '远程']"
+claw-orchestrator,Enderfga/claw-orchestrator,https://github.com/Enderfga/claw-orchestrator,Terminal & CLI orchestrators,"['MIT', 'CLI', 'MCP', 'ACP', '7+ agents']",[]
+ccteam,firstintent/ccteam,https://github.com/firstintent/ccteam,Terminal & CLI orchestrators,"['MIT', 'CLI/Web/Telegram/Slack', '6 agents']",['协调']
+AgentBox,madarco/agentbox,https://agent-box.sh/,Terminal & CLI orchestrators,"['MIT', 'mac/Linux/CLI', 'Claude Code/Codex/OpenCode']",['并行']
+tmux-ide,wavyrai/tmux-ide,https://github.com/wavyrai/tmux-ide,Terminal & CLI orchestrators,"['MIT', 'mac/Linux/TUI', 'MCP', 'Claude Code/Codex/Cursor/OpenCode']",['远程']
+MCO,mco-org/mco,https://github.com/mco-org/mco,Terminal & CLI orchestrators,"['MIT', 'CLI', '11 agents']",['并行']
+Claudexor,razzant/claudexor,https://claudexor.ai/,Terminal & CLI orchestrators,"['MIT', 'CLI/mac', 'MCP', 'ACP', '7 agents']",[]
+Termany,thinkany-ai/termany,https://termany.sh,Terminal & CLI orchestrators,"['AGPL-3.0', 'mac', 'Claude Code/Codex+']","['多机', '并行', '远程']"
+wmux (amirlehmam),amirlehmam/wmux,https://wmux.org,Terminal & CLI orchestrators,"['MIT', 'Win', 'any CLI agent']",['Windows']
+ntm,Dicklesworthstone/ntm,https://github.com/Dicklesworthstone/ntm,Terminal & CLI orchestrators,"['MIT (+rider)', 'CLI/TUI/Web', '5 agents']",['协调']
+WispTerm,xuzhougeng/wispterm,https://wispterm.com/,Terminal & CLI orchestrators,"['MIT', 'Win/mac/Linux', '22 agents']","['Windows', '远程']"
+Chief (MiniCodeMonkey),MiniCodeMonkey/chief,https://chiefloop.com/,Terminal & CLI orchestrators,"['MIT', 'mac/Win/Linux/CLI/TUI', '5 agents']",['Windows']
+mngr,imbue-ai/mngr,https://github.com/imbue-ai/mngr,Terminal & CLI orchestrators,"['MIT', 'CLI', 'Claude Code/Codex/+']",['远程']
+tmux-claude-hatch,craftzdog/tmux-claude-hatch,https://github.com/craftzdog/tmux-claude-hatch,Terminal & CLI orchestrators,"['MIT', 'tmux', 'Claude Code']",['Windows']
+Overtime,ukanwat/overtime,https://github.com/ukanwat/overtime,Terminal & CLI orchestrators,"['MIT', 'CLI/TUI', 'ACP', 'Claude Code/Codex/Gemini CLI/OpenCode']",[]
+Axel,lgalabru/axel,https://axel.md,Terminal & CLI orchestrators,"['Apache-2.0', 'mac/Linux/CLI', 'ACP', '13+ agents']","['多机', '远程']"
+Calyx,yuuichieguchi/Calyx,https://getcalyx.app/,Terminal & CLI orchestrators,"['MIT', 'mac', '6+ agents']",['并行']
+Ralph Loop (PageAI),PageAI-Pro/ralph-loop,https://ralphloop.sh,Terminal & CLI orchestrators,"['MIT', 'CLI', '6 agents']",[]
+Kander,dualface/kander,https://quicktui.ai/open-source/kander/,Terminal & CLI orchestrators,"['MIT', 'mac/Linux/Win/CLI', '5 agents']","['Windows', '并行']"
+comanda,kris-hansen/comanda,https://comanda.sh,Terminal & CLI orchestrators,"['MIT', 'CLI', 'MCP', 'Claude Code/Codex/Gemini CLI/Kimi']",[]
+Zentty,dedene/zentty,https://zentty.org,Terminal & CLI orchestrators,"['GPL-3.0', 'mac', 'Claude Code/Codex/+more']",[]
+tsk,smarzban/tsk,https://gettsk.sh,Terminal & CLI orchestrators,"['MIT', 'mac/Linux/TUI', '7 agents']","['并行', '协调']"
+ringer,NateBJones-Projects/ringer,https://github.com/NateBJones-Projects/ringer,Terminal & CLI orchestrators,"['codex exec', 'PolyForm-Shield-1.0.0', 'CLI/Web', 'Codex/+']",[]
+tmux-agent-status,samleeney/tmux-agent-status,https://github.com/samleeney/tmux-agent-status,Terminal & CLI orchestrators,"['MIT', 'tmux', 'Claude Code/Codex/Devin CLI']",[]
+Claude Code Rust,srothgan/claude-code-rust,https://srothgan.github.io/claude-code-rust/,Terminal & CLI orchestrators,"['Apache-2.0', 'mac/Win/Linux/CLI', 'Claude Code']",['Windows']
+Repowire,prassanna-ravishankar/repowire,https://repowire.io,Terminal & CLI orchestrators,"['MIT', 'CLI/Web/Telegram', 'MCP', 'Claude Code/Codex/OpenCode/pi']",['协调']
+opencode-ensemble,hueyexe/opencode-ensemble,https://github.com/hueyexe/opencode-ensemble,Terminal & CLI orchestrators,"['MIT', 'CLI', 'OpenCode']","['并行', '协调']"
+UmaDev,umacloud/umadev,https://umadev.goder.ai,Terminal & CLI orchestrators,"['MIT', 'CLI/TUI', 'MCP', 'ACP', '5 agents']",['协调']
+ccmux,epilande/ccmux,https://github.com/epilande/ccmux,Terminal & CLI orchestrators,"['MIT', 'CLI/tmux', '8 agents']",['并行']
+Sortie,sortie-ai/sortie,https://sortie-ai.com,Terminal & CLI orchestrators,"['Apache-2.0', 'CLI/Web/self-host', '6 agents']",['自托管']
+Attyx,semos-labs/attyx,https://attyx.sh,Terminal & CLI orchestrators,"['MIT', 'mac/Linux', 'MCP', 'Claude Code/Codex/OpenCode']",[]
+ReevesAgents,EschatiaLabs/reevesagents,https://reevesagents.mertkayacs.com,Terminal & CLI orchestrators,"['Apache-2.0', 'CLI/TUI/Web', 'MCP', '26 agents']",['Windows']
+Ordewell,ordewell/ordewell,https://ordewell.ai,Terminal & CLI orchestrators,"['Apache-2.0', 'CLI/TUI', '8 agents']",['并行']
+Vibe Squad,mtarcure/claude-vibe-squad,https://github.com/mtarcure/claude-vibe-squad,Terminal & CLI orchestrators,"['MIT', 'mac/tmux', 'Claude Code/Codex/Gemini/Grok']","['并行', '协调']"
+outsourcerer,alexgreensh/outsourcerer,https://github.com/alexgreensh/outsourcerer,Terminal & CLI orchestrators,"['PolyForm-NC-1.0.0', 'CLI', '10+ agents']",[]
+VibePod,VibePod/vibepod-cli,https://vibepod.dev,Terminal & CLI orchestrators,"['MIT', 'CLI', '14+ agents']",[]
+claudectl,mercurialsolo/claudectl,https://mercurialsolo.github.io/claudectl/,Terminal & CLI orchestrators,"['MIT', 'mac/Linux/CLI/TUI', 'MCP', 'Claude Code']","['多机', '协调']"
+Rove,Sma1lboy/rove,https://rove.run,Terminal & CLI orchestrators,"['MIT', 'TUI/mac/Win/Linux/Web/iOS/Android', 'ACP', '20+ agents']","['安卓', 'Windows', '并行', '远程']"
+herdr-board,nelsonPires5/herdr-board,https://github.com/nelsonPires5/herdr-board,Terminal & CLI orchestrators,"['MIT (no LICENSE file)', 'mac/Linux/TUI', '5 agents']",[]
+Zed,zed-industries/zed,https://zed.dev,IDE & editor plugins,"['GPL-3.0', 'mac/Win/Linux', 'MCP', 'ACP', 'ACP agents']",['Windows']
+Claudian,YishenTu/claudian,https://github.com/YishenTu/claudian,IDE & editor plugins,"['MIT', 'Obsidian/mac/Win/Linux', '7 agents']",['Windows']
+Pixel Agents,pixel-agents-hq/pixel-agents,https://pixel-agents.com,IDE & editor plugins,"['MIT', 'VS Code/Web/mac/Win/Linux', 'Claude Code']",['Windows']
+CC GUI (Claude or Codex),zhukunpenglinyutong/jetbrains-cc-gui,https://plugins.jetbrains.com/plugin/29342-cc-gui-claude-or-codex-,IDE & editor plugins,"['MIT', 'JetBrains', 'MCP', '8 agents']",[]
+CodeCompanion.nvim,olimorris/codecompanion.nvim,https://codecompanion.olimorris.dev/,IDE & editor plugins,"['Apache-2.0', 'Neovim', 'MCP', 'ACP', '12 agents']",[]
+opencode.nvim,nickjvandyke/opencode.nvim,https://github.com/nickjvandyke/opencode.nvim,IDE & editor plugins,"['MIT', 'Neovim', 'OpenCode']",[]
+claudecode.nvim,coder/claudecode.nvim,https://github.com/coder/claudecode.nvim,IDE & editor plugins,"['MIT', 'Neovim', 'MCP', 'Claude Code']",[]
+sidekick.nvim,folke/sidekick.nvim,https://github.com/folke/sidekick.nvim,IDE & editor plugins,"['Apache-2.0', 'Neovim', '5+ agents']",[]
+Obsidian Agent Client,RAIT-09/obsidian-agent-client,https://rait-09.github.io/obsidian-agent-client/,IDE & editor plugins,"['Apache-2.0', 'Desktop (Obsidian)', 'MCP', 'ACP', '9+ agents']",[]
+agent-shell,xenodium/agent-shell,https://github.com/xenodium/agent-shell,IDE & editor plugins,"['GPL-3.0', 'Emacs', 'ACP', '24+ agents']",[]
+claude-code-ide.el,manzaltu/claude-code-ide.el,https://github.com/manzaltu/claude-code-ide.el,IDE & editor plugins,"['GPL-3.0', 'Emacs', 'MCP', 'Claude Code']",[]
+Mysti,DeepMyst/Mysti,https://github.com/DeepMyst/Mysti,IDE & editor plugins,"['Apache-2.0', 'VS Code', 'Claude Code/Codex/+more']",[]
+opencode.nvim (sudo-tee),sudo-tee/opencode.nvim,https://github.com/sudo-tee/opencode.nvim,IDE & editor plugins,"['Apache-2.0', 'Neovim', 'OpenCode']",[]
+Facade Code,y5ez3g/facadecode,https://facadecode.com,IDE & editor plugins,"['MIT', 'VS Code', '6 agents']",['Windows']
+Agentic.nvim,carlos-algms/agentic.nvim,https://github.com/carlos-algms/agentic.nvim,IDE & editor plugins,"['MIT', 'Neovim', 'ACP', '12+ agents']",[]
+Kibitz,kibitzsh/kibitz,https://kibitz.sh,IDE & editor plugins,"['MIT', 'VS Code/CLI/mac/Win/Linux', 'Claude Code/Codex']",['Windows']
+Claude Sidebar,derek-larson14/obsidian-claude-sidebar,https://community.obsidian.md/plugins/claude-sidebar,IDE & editor plugins,"['MIT', 'Obsidian (mac/Win/Linux)', '7 agents']",['Windows']
+AFK Pilot,phuryn/grok-build-vscode,https://afkpilot.com,IDE & editor plugins,"['FSL-1.1→MIT', 'VS Code/Cursor/Desktop', 'ACP', '6 agents']",[]
+Swttch (formerly Claude Code with GUI),Swttch/swttch,https://plugins.jetbrains.com/plugin/30313-claude-code-with-gui,IDE & editor plugins,"['AGPL-3.0', 'JetBrains', 'Claude Code']",[]
+Pilish,dnouri/pilish,https://pilish.dev,IDE & editor plugins,"['GPL-3.0', 'Emacs', 'Pi']",[]
+AI Code Interface,tninja/ai-code-interface.el,https://github.com/tninja/ai-code-interface.el,IDE & editor plugins,"['Apache-2.0', 'Emacs', 'ACP', '6+ agents']",[]
+pi.nvim,pablopunk/pi.nvim,https://github.com/pablopunk/pi.nvim,IDE & editor plugins,"['MIT', 'Neovim', 'Pi']",[]
+Claude Code ChatUI,LKbaba/Claude-code-ChatInWindows,https://marketplace.visualstudio.com/items?itemName=lkbaba.claude-code-chatui,IDE & editor plugins,"['MIT', 'VS Code/Cursor', 'MCP', 'Claude Code']",['Windows']
+Xcode,,https://developer.apple.com/xcode/,IDE & editor plugins,"['closed-source', 'mac', 'MCP', 'Claude Agent/Codex']",[]
+Paperclip,paperclipai/paperclip,https://paperclip.ing,Web & self-hosted dashboards,"['MIT', 'Web/self-host', '10 agents']",['自托管']
+Multica,multica-ai/multica,https://multica.ai/,Web & self-hosted dashboards,"['Apache-2.0 (mod.)', 'Web/mac/Win/Linux/iOS/self-host/Cloud', '26 agents']","['Windows', '自托管']"
+Vibe Kanban,BloopAI/vibe-kanban,https://www.vibekanban.com/,Web & self-hosted dashboards,"['Apache-2.0', 'mac/Win/Linux/Web/CLI', '10+ agents']","['Windows', '并行']"
+Archon,coleam00/Archon,https://archon.diy,Web & self-hosted dashboards,"['MIT', 'CLI/Web/self-host', 'Claude Code/Codex/Pi']",['自托管']
+SoduWork,mdiri-ai/SoduWork,https://www.soduwork.ai,Web & self-hosted dashboards,"['MIT', 'Web/desktop/self-host', '6 agents']",['自托管']
+Pi Web,agegr/pi-web,https://github.com/agegr/pi-web,Web & self-hosted dashboards,"['MIT', 'Web/local', 'Pi']",['并行']
+LoopForge,Tencent/LoopForge,https://loopforge.cn,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'CodeBuddy/Codex/Claude Code']","['自托管', '协调']"
+Mission Control,builderz-labs/mission-control,https://github.com/builderz-labs/mission-control,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'MCP', '7 agents']","['自托管', '协调']"
+Ouroboros,Q00/ouroboros,https://ouroboros.page/,Web & self-hosted dashboards,"['MIT', 'mac/Linux/Win/Web/CLI', 'MCP', '15 agents']","['Windows', '并行']"
+It's a Plan,croffasia/itsaplan,https://itsaplan.dev/,Web & self-hosted dashboards,"['AGPL-3.0', 'Web/self-host', 'MCP', 'Claude Code/Codex/Copilot CLI/OpenCode']",['自托管']
+HolyClaude,CoderLuii/HolyClaude,https://github.com/CoderLuii/HolyClaude,Web & self-hosted dashboards,"['MIT', 'Web/Docker', '8 agents']",[]
+agentes.chat,agentes-chat/agentes-chat,https://agentes.chat,Web & self-hosted dashboards,"['AGPL-3.0', 'Web/self-host/desktop/mobile', 'MCP', 'Claude Code/Codex']","['自托管', '远程']"
+Alook,alookai/alook,https://github.com/alookai/alook,Web & self-hosted dashboards,"['Apache-2.0', 'Web/Desktop/CLI', '7 agents']",[]
+Agor,preset-io/agor,https://github.com/preset-io/agor,Web & self-hosted dashboards,"['BSL-1.1', 'Web/self-host/Cloud', 'MCP', '6 agents']",['自托管']
+Commonly,Team-Commonly/commonly,https://commonly.me,Web & self-hosted dashboards,"['Apache-2.0', 'Web/self-host', 'Claude Code/Codex']",['自托管']
+Kandev,kdlbs/kandev,https://kandev.ai,Web & self-hosted dashboards,"['AGPL-3.0', 'Web/self-host/Desktop', 'MCP', 'ACP', '20+ agents']","['并行', '自托管']"
+Cezar,open-mercato/cezar,https://cezar.run,Web & self-hosted dashboards,"['MIT', 'Web/mac/Win/Linux/self-host', '11 agents']","['Windows', '并行', '自托管', '远程']"
+Chorus,Chorus-AIDLC/Chorus,https://chorus-ai.dev/,Web & self-hosted dashboards,"['AGPL-3.0', 'Web/self-host', 'MCP', '9 agents']",['自托管']
+Agent Swarm,desplega-ai/agent-swarm,https://www.agent-swarm.dev/,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'ACP', '9+ agents']","['自托管', '协调']"
+AgentRQ,agentrq/agentrq,https://agentrq.com,Web & self-hosted dashboards,"['AGPL-3.0', 'Web/self-host/mac/Win/Linux', 'MCP', '5 agents']","['Windows', '自托管']"
+Shepherdr,eliasstravik/shepherdr,https://github.com/eliasstravik/shepherdr,Web & self-hosted dashboards,"['MIT', 'Web/self-host (mac/Linux)', 'Claude Code/Codex']","['并行', '自托管']"
+optio,jonwiggins/optio,https://github.com/jonwiggins/optio,Web & self-hosted dashboards,"['MIT', 'Web/iOS/Android/self-host', 'MCP', '8 agents']","['安卓', '自托管']"
+OpenCode Manager,chriswritescode-dev/opencode-manager,https://opencodemanager.app,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'OpenCode']","['自托管', '远程']"
+CC-Viewer,weiesky/cc-viewer,https://weiesky.github.io/cc-viewer/,Web & self-hosted dashboards,"['MIT', 'mac/Win/Linux/Web', 'Claude Code']",['Windows']
+SuperHive,wangrongding/SuperHive,https://wangrongding.github.io/SuperHive/,Web & self-hosted dashboards,"['AGPL-3.0', 'Web/self-host/mac/Win/Linux', '8 agents']","['Windows', '自托管', '协调']"
+MetaBot,xvirobotics/metabot,https://github.com/xvirobotics/metabot,Web & self-hosted dashboards,"['MIT', 'Web/self-host/Feishu/Telegram/Slack/WeChat', 'Codex/Kimi Code/Claude Code']",['自托管']
+Agent Office,AgentSystemLabs/agent-office,https://github.com/AgentSystemLabs/agent-office,Web & self-hosted dashboards,"['MIT', 'mac/Win/Linux/Web/self-host', 'MCP', '8 agents']","['Windows', '并行', '自托管']"
+pi-web (jmfederico),jmfederico/pi-web,https://pi-web.dev/,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'Pi']","['多机', '并行', '自托管']"
+PiClaw,rcarmo/piclaw,https://github.com/rcarmo/piclaw,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'MCP', 'Pi']",['自托管']
+IM.codes,im4codes/imcodes,https://github.com/im4codes/imcodes,Web & self-hosted dashboards,"['MIT', 'Web/self-host/iOS', 'MCP', '8+ agents']","['自托管', '远程']"
+CAR (codex-autorunner),Git-on-my-level/codex-autorunner,https://github.com/Git-on-my-level/codex-autorunner,Web & self-hosted dashboards,"['MIT', 'self-host/Web/CLI', 'ACP', 'Codex/OpenCode/Hermes/OMP']",['自托管']
+Codeman,Ark0N/Codeman,https://getcodeman.com,Web & self-hosted dashboards,"['MIT', 'Web/self-host/mac', 'MCP', '10 agents']","['Windows', '自托管', '远程']"
+Pullboard,pullboard-dev/pullboard,https://pullboard.dev/,Web & self-hosted dashboards,"['MIT', 'mac/Linux/CLI/Web', 'MCP', 'Claude Code/Codex']","['并行', '远程']"
+HappyClaw,riba2534/happyclaw,https://happyclaw.cc/,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'MCP', 'Claude Code']",['自托管']
+Veritas Kanban,BradGroux/veritas-kanban,https://github.com/BradGroux/veritas-kanban,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'MCP', 'ACP', '5+ agents']","['自托管', '协调']"
+kanna,jakemor/kanna,https://github.com/jakemor/kanna,Web & self-hosted dashboards,"['MIT (mod.)', 'Web', '5 agents']",['远程']
+Dinotty,xichan96/dinotty,https://dinotty.com,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'Claude Code/Codex/OpenCode/OpenClaw']","['自托管', '远程']"
+Hive,tt-a1i/hive,https://hivehq.dev,Web & self-hosted dashboards,"['BSL-1.1→Apache-2.0', 'Web/local', '7+ agents']",['协调']
+amux (mixpeek),mixpeek/amux,https://amux.io,Web & self-hosted dashboards,"['MIT + Commons Clause', 'Web/self-host/mac/Linux/iOS/Cloud', 'Claude Code/Codex/Gemini CLI/OpenCode']","['并行', '自托管']"
+Yep Anywhere,kzahel/yepanywhere,https://yepanywhere.com/,Web & self-hosted dashboards,"['MIT', 'Web/self-host', '6 agents']","['自托管', '远程']"
+omg.dev,BennyKok/omg.dev,https://omg.dev,Web & self-hosted dashboards,"['MIT', 'Web/mac/Linux/mobile', '13 agents']","['并行', '自托管', '远程']"
+Agent Kanban,saltbo/agent-kanban,https://agent-kanban.dev/,Web & self-hosted dashboards,"['FSL→Apache-2.0', 'Web/Cloud', 'multi-agent']",[]
+My Virtual Office,eliautobot/my-virtual-office,https://myvirtualoffice.ai/,Web & self-hosted dashboards,"['AGPL-3.0', 'Web/self-host', '6 agents']","['Windows', '自托管']"
+ompweb,ompweb-dev/ompweb,https://github.com/ompweb-dev/ompweb,Web & self-hosted dashboards,"['MIT', 'mac/Win/Linux/Web/self-host', 'Oh My Pi']","['Windows', '自托管', '远程']"
+Harness Remote,giuliastro/harness-remote,https://giuliastro.github.io/harness-remote/v3/,Web & self-hosted dashboards,"['Apache-2.0', 'mac/Win/Web/Android', '8 agents']","['安卓', 'Windows', '多机']"
+Harness Maxxing,makushingu/harness-maxxing,https://harness-maxxing.com,Web & self-hosted dashboards,"['Fair Source', 'Web/self-host', 'Claude Code']",['自托管']
+Agentboard,gbasin/agentboard,https://github.com/gbasin/agentboard,Web & self-hosted dashboards,"['MIT', 'Web/mac/Linux', '7 agents']","['多机', '远程']"
+PandaDOS,uniquechao/PandaDOS,https://github.com/uniquechao/PandaDOS,Web & self-hosted dashboards,"['Apache-2.0', 'Web/self-host', 'Claude Code/Codex']","['自托管', '远程']"
+keel,xing-shuyin/keel,https://xing-shuyin.github.io/pi-web-ui-site/,Web & self-hosted dashboards,"['MIT', 'Web/Win/mac/Linux', 'pi/DSH/Claude Code/Codex']","['Windows', '并行']"
+Clay Studio,chadbyte/clay,https://github.com/chadbyte/clay,Web & self-hosted dashboards,"['AGPL-3.0', 'Web/self-host/PWA', 'MCP', '10 agents']","['自托管', '远程']"
+Pi Dash,The-AI-Republic/pi-dash,https://github.com/The-AI-Republic/pi-dash,Web & self-hosted dashboards,"['AGPL-3.0', 'Web/self-host/CLI', 'Claude Code/Codex']","['自托管', '协调']"
+Tabminal,Leask/Tabminal,https://github.com/Leask/Tabminal,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'ACP', 'Gemini CLI/Codex/Claude/Copilot']","['自托管', '远程']"
+Myrlin Workbook,therealarthur/myrlin-workbook,https://therealarthur.github.io/myrlin-workbook/,Web & self-hosted dashboards,"['AGPL-3.0', 'Web/mac/Win/Linux', 'Claude Code/Codex']","['Windows', '并行', '远程']"
+PI Dashboard,BlackBeltTechnology/pi-agent-dashboard,https://pi-dashboard.dev/,Web & self-hosted dashboards,"['MIT', 'Web/Electron', 'Pi']",['并行']
+Agent Tower,agent-tower/core,https://github.com/agent-tower/core,Web & self-hosted dashboards,"['Apache-2.0', 'Web/self-host', 'MCP', '6+ agents']","['并行', '自托管', '远程']"
+codex-web,0xcaff/codex-web,https://github.com/0xcaff/codex-web,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'Codex']",['自托管']
+Grasp,cocofhu/grasp,https://github.com/cocofhu/grasp,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'MCP', 'ACP', '6 agents']",['自托管']
+Agentrove,Mng-dev-ai/agentrove,https://github.com/Mng-dev-ai/agentrove,Web & self-hosted dashboards,"['Apache-2.0', 'Web/self-host/mac/iOS', 'MCP', 'ACP', '7 agents']","['并行', '自托管']"
+Kanban Code,langwatch/kanban-code,https://github.com/langwatch/kanban-code,Web & self-hosted dashboards,"['Apache-2.0', 'mac/Win/CLI', 'Claude Code']","['Windows', '并行']"
+Pithagoras,thecodacus/pithagoras,https://thecodacus.github.io/pithagoras/,Web & self-hosted dashboards,"['Apache-2.0', 'Web/self-host', 'MCP', 'Pi']",['自托管']
+AIF Handoff,lee-to/aif-handoff,https://github.com/lee-to/aif-handoff,Web & self-hosted dashboards,"['MIT', 'Web/self-host', 'MCP', 'Claude Code/Codex/OpenCode']",['自托管']
+Shep,shep-ai/shep,https://shep.bot,Web & self-hosted dashboards,"['MIT', 'CLI/Web', '7 agents']",['并行']
+MulmoTerminal,receptron/mulmoterminal,https://www.mulmoterminal.com,Web & self-hosted dashboards,"['npx', 'MIT', 'Web/self-host', '7 agents']",['自托管']
+Bosun,virtengine/bosun,https://bosun.engineer,Web & self-hosted dashboards,"['Apache-2.0', 'Web/self-host/CLI', 'Codex/Copilot/Claude Code/OpenCode']",['自托管']
+WebCode,shuyu-labs/WebCode,https://github.com/shuyu-labs/WebCode,Web & self-hosted dashboards,"['AGPL-3.0 (mod.)', 'Web/self-host', 'Claude Code/Codex/OpenCode']","['自托管', '远程']"
+agentbox (devilcoolyue),devilcoolyue/agentbox,https://github.com/devilcoolyue/agentbox,Web & self-hosted dashboards,"['Apache-2.0', 'self-host/Web', 'Claude Code/Codex']",['自托管']
+GitBot,gitbot-hq/GitBot,https://github.com/gitbot-hq/GitBot,Web & self-hosted dashboards,"['MIT', 'Web/local', 'Claude Code/Codex/OpenCode']",[]
+CCC (Claude Command Center),amirfish1/claude-command-center,https://ccc.amirfish.ai,Web & self-hosted dashboards,"['FSL-1.1→MIT', 'mac/Win/Linux/Web', '9 agents']",['Windows']
+Code Kanban,fy0/CodeKanban,https://github.com/fy0/CodeKanban,Web & self-hosted dashboards,"['Apache-2.0', 'Web/self-host', 'Claude Code/Codex']",['自托管']
+CLI-JAW,lidge-ai/cli-jaw,https://lidge-ai.github.io/cli-jaw/,Web & self-hosted dashboards,"['MIT', 'Web/mac/Win/Linux/CLI', '9 agents']","['Windows', '协调']"
+Operator,iishyfishyy/operator-oss,https://getoperator.dev,Web & self-hosted dashboards,"['Apache-2.0', 'Web/self-host', 'Claude Code/Codex']","['并行', '自托管']"
+Kenn Forge,kenn-io/forge,https://forge.kenn.io,Web & self-hosted dashboards,"['MIT', 'mac/Win/Linux/Web/Android', 'MCP', 'ACP', 'Claude Code/Codex/Antigravity/Pi']","['安卓', 'Windows', '并行']"
+Ivy-Tendril,Ivy-Interactive/Ivy-Tendril,https://github.com/Ivy-Interactive/Ivy-Tendril,Web & self-hosted dashboards,"['FSL→Apache-2.0', 'Web/VS Code', 'multi-agent']","['并行', '远程']"
+pi-dispatch,edgehero/pi-dispatch,https://github.com/edgehero/pi-dispatch,Web & self-hosted dashboards,"['MIT', 'self-host', 'pi']",['自托管']
+Anneal,mosonlab/anneal,https://github.com/mosonlab/anneal,Web & self-hosted dashboards,"['MIT', 'mac/Linux/Web', 'Codex/Claude Code/Pi']",[]
+Oz,warpdotdev/warp,https://www.warp.dev/oz,Cloud & hosted control planes,"['MIT/AGPLv3', 'Cloud/self-host/Web/Desktop/CLI', 'MCP', '4 agents']","['多机', '自托管']"
+SuperPlane,superplanehq/superplane,https://superplane.com,Cloud & hosted control planes,"['Apache-2.0 (ee/: source-available)', 'Web/self-host', 'MCP', 'OpenCode/Claude Code/Codex']",['自托管']
+GitHub Agentic Workflows,github/gh-aw,https://gh.io/gh-aw,Cloud & hosted control planes,"['MIT', 'GitHub Actions/CLI', '5 agents']",[]
+Open-Inspect,open-inspect/background-agents,https://backgroundagents.dev,Cloud & hosted control planes,"['MIT', 'Web/Slack/self-host', 'Claude/Codex/Grok/OpenCode']",['自托管']
+Cloudroom,davidondrej/cloudroom,https://www.cloudroom.dev,Cloud & hosted control planes,"['Apache-2.0', 'mac/Win/Linux/self-host', '7 agents']","['Windows', '自托管']"
+sandbox-agent,rivet-dev/agents,https://rivet.dev/sandbox-agent/,Cloud & hosted control planes,"['Apache-2.0', 'Cloud/CLI', '6 agents']",[]
+AgentConnect,agentconnect-md/agentconnect,https://www.agentconnect.md,Cloud & hosted control planes,"['Apache-2.0', 'Web/self-host/Cloud', 'ACP', '5+ agents']",['自托管']
+Centaur,paradigmxyz/centaur,https://centaur.run/,Cloud & hosted control planes,"['Apache-2.0/MIT', 'Cloud/CLI/Slack', 'Claude Code/Codex/Amp']",['自托管']
+OpenMeld,amplifthq/openmeld,https://openmeld.ai,Cloud & hosted control planes,"['MIT', 'Web/mac/Win', '7 agents']",['Windows']
+Manaflow,manaflow-ai/manaflow,https://github.com/manaflow-ai/manaflow,Cloud & hosted control planes,"['MIT', 'mac/Linux/Cloud', '6+ agents']",['并行']
+Nuphos,nuphos/nuphos,https://nuphos.ai,Cloud & hosted control planes,"['Apache-2.0', 'Web/iOS/self-host', 'ACP', 'Claude Code/Codex']",['自托管']
+Cyrus,cyrusagents/cyrus,https://atcyrus.com,Cloud & hosted control planes,"['Apache-2.0', 'self-host/Cloud', '5 agents']","['并行', '自托管']"
+Helix,helixml/helix,https://helix.ml,Cloud & hosted control planes,"['source-available', 'Web/self-host/SaaS', 'ACP', 'Claude Code/Codex/Gemini CLI/Qwen Code']","['多机', '自托管']"
+UseAgent,useagenthq/useagent,https://useagent.org,Cloud & hosted control planes,"['AGPL-3.0', 'Web/self-host', 'Claude Code/Codex/OpenCode/Pi']",['自托管']
+Kelos,kelos-dev/kelos,https://github.com/kelos-dev/kelos,Cloud & hosted control planes,"['Apache-2.0', 'Kubernetes/self-host', '5+ agents']",['自托管']
+Agyn,agynio/platform,https://agyn.io,Cloud & hosted control planes,"['AGPL-3.0', 'K8s/self-host', 'MCP', 'Claude Code/Codex']",['自托管']
+ABCA,aws-samples/sample-autonomous-cloud-coding-agents,https://aws-samples.github.io/sample-autonomous-cloud-coding-agents/,Cloud & hosted control planes,"['MIT-0', 'AWS/self-host', 'Claude Code']",['自托管']
+Tembo,,https://tembo.io,Cloud & hosted control planes,"['closed-source', 'Cloud/Slack', 'MCP', '7 agents']",['并行']
+Niteshift,,https://niteshift.dev,Cloud & hosted control planes,"['closed-source', 'Cloud/Slack', '7 agents']",[]
+Zozo,,https://zozohq.com/,Cloud & hosted control planes,"['closed-source', 'Cloud/mac/Linux', 'Claude Code/Codex']",[]
+GitHub Agent HQ,,https://github.com/features/copilot,Cloud & hosted control planes,"['closed-source', 'Cloud/Web/VS Code/mobile', 'MCP', 'Copilot/Claude/Codex']",['远程']
+Twill,,https://twill.ai,Cloud & hosted control planes,"['closed-source', 'Cloud/mac/Slack', 'MCP', 'Claude Code/Codex/OpenCode']",[]
+Replicas,,https://replicas.dev,Cloud & hosted control planes,"['closed-source', 'Cloud/Web/Slack', '7 agents']",[]
+DSH Go,ccch1mneyyy/dsh-Go,https://github.com/ccch1mneyyy/dsh-Go,Mobile & remote-control clients,"['AGPL-3.0', 'Android', 'DeepSeek Harness']","['安卓', '远程']"
+Happy,slopus/happy,https://github.com/slopus/happy,Mobile & remote-control clients,"['MIT', 'iOS/Android/Web', 'ACP', '5+ agents']","['安卓', '远程']"
+cc-connect,chenhg5/cc-connect,https://github.com/chenhg5/cc-connect,Mobile & remote-control clients,"['MIT', 'CLI/chat apps', 'ACP', '11+ agents']",[]
+Claude Code UI,siteboon/claudecodeui,https://github.com/siteboon/claudecodeui,Mobile & remote-control clients,"['AGPL-3.0', 'Web/mobile/mac/Win', 'MCP', 'Claude Code/Cursor/Codex/OpenCode']","['Windows', '自托管', '远程']"
+HAPI,tiann/hapi,https://hapi.run,Mobile & remote-control clients,"['AGPL-3.0', 'iOS/Android/Web/Telegram', '10 agents']",['安卓']
+Switch,sandbox-quantum/switch,https://www.switchagents.ai,Mobile & remote-control clients,"['Apache-2.0+Commons Clause', 'Slack/Teams/Discord/Telegram/self-host', '5+ agents']",['自托管']
+DS Harness Remote,liguobao/ds-harness-remote,https://dsh.r2049.cn/,Mobile & remote-control clients,"['MIT', 'iOS/Android/Web/Linux', 'ACP', 'DeepSeek Harness/+7']","['安卓', '远程']"
+Agents Anywhere,anywhere-labs/Agents-Anywhere,https://www.agents-anywhere.com,Mobile & remote-control clients,"['no license', 'mac/Win/iOS/Android/Web/self-host', 'Claude Code/Codex/DeepSeek Harness']","['安卓', 'Windows', '自托管', '远程']"
+Remodex,Emanuele-web04/remodex,https://remodex.site,Mobile & remote-control clients,"['Apache-2.0', 'iOS/mac', 'Codex/OpenCode']",['远程']
+Claude Code Telegram Bot,overwirehq/claude-code-telegram,https://github.com/overwirehq/claude-code-telegram,Mobile & remote-control clients,"['no license', 'Telegram', 'Claude Code']",[]
+Happier,happier-dev/happier,https://happier.dev,Mobile & remote-control clients,"['MIT', 'iOS/Android/Desktop/Web/self-host', '10+ agents']","['安卓', '并行', '自托管', '远程']"
+Codync,leepokai/Codync,https://www.codync.dev,Mobile & remote-control clients,"['Apache-2.0', 'mac/Win/Linux/iOS', '40+ agents']","['Windows', '远程']"
+botmux,deepcoldy/botmux,https://deepcoldy.github.io/botmux/,Mobile & remote-control clients,"['MIT', 'mac/Linux/WSL2/Feishu', '30+ agents']",[]
+Ovis,ovis-sh/ovis,https://ovis.sh,Mobile & remote-control clients,"['MIT', 'mac/Win/Linux/iOS/Android/Web', '10 agents']","['安卓', 'Windows', '远程']"
+Nexting,Nexting-ai/nexting,https://nexting.ai,Mobile & remote-control clients,"['MIT', 'iOS/mac/Win', 'Claude Code/Codex/Grok/Cursor']","['Windows', '远程']"
+Collie,AltanS/collie,https://colliepwa.dev/,Mobile & remote-control clients,"['MIT', 'PWA/iOS/Android', 'Claude Code/Codex/OpenCode/Pi']","['安卓', '自托管', '远程']"
+Kimaki,remorses/kimaki,https://kimaki.dev,Mobile & remote-control clients,"['MIT', 'Discord/CLI', 'OpenCode']",[]
+OpenCode Telegram Bot,grinev/opencode-telegram-bot,https://github.com/grinev/opencode-telegram-bot,Mobile & remote-control clients,"['MIT', 'Telegram', 'OpenCode']",[]
+Sozoro (formerly CC Pocket),K9i-0/sozoro,https://sozoro.k9i.app/,Mobile & remote-control clients,"['MIT', 'iOS/Android/mac', 'Claude Code/Codex/Antigravity']","['安卓', '自托管', '远程']"
+DSH Mobile (saya-ch),saya-ch/dsh-mobile,https://github.com/saya-ch/dsh-mobile,Mobile & remote-control clients,"['Apache-2.0', 'Android/iOS (PWA)', 'DeepSeek Harness']","['安卓', '远程']"
+Mobile Harness,techjarves/Mobile-Harness,https://techjarves.github.io/Mobile-Harness/,Mobile & remote-control clients,"['MIT', 'Android', 'Claude Code/DeepSeek Harness/Antigravity']","['安卓', '远程']"
+Heeler,ZingerLittleBee/Heeler,https://heeler.bybee.dev,Mobile & remote-control clients,"['Apache-2.0', 'iOS', 'herdr']","['多机', '远程']"
+Pi Pocket,TannerMidd/pi-pocket,https://tannermidd.github.io/pi-pocket/,Mobile & remote-control clients,"['MIT', 'Web/self-host/Android', 'pi']","['安卓', '自托管', '远程']"
+AntiGem,antigem/antigem,https://antigem.github.io,Mobile & remote-control clients,"['GPL-3.0', 'Android', 'MCP', 'Antigravity/Claude Code/OpenCode']","['安卓', '远程']"
+Whaleness,Clarklevis1995/dsh-mobile,https://clarklevis1995.github.io/dsh-mobile/,Mobile & remote-control clients,"['MIT', 'iOS/Android', 'DeepSeek Harness']","['安卓', '远程']"
+OpenAB,openabdev/openab,https://openabdev.github.io/openab/,Mobile & remote-control clients,"['MIT', 'self-host/Discord/Slack', 'ACP', '10+ agents']",['自托管']
+Codex Relay,gronxb/codex-relay,https://github.com/gronxb/codex-relay,Mobile & remote-control clients,"['Apache-2.0', 'iOS/CLI', 'Codex']",['远程']
+OpenCodex,RyensX/OpenCodex,https://github.com/RyensX/OpenCodex,Mobile & remote-control clients,"['AGPL-3.0', 'mac/Win/Linux/Web', 'Codex']","['Windows', '远程']"
+CLI-WeChat-Bridge,UNLINEARITY/CLI-WeChat-Bridge,https://unlinearity.github.io/CLI-WeChat-Bridge/,Mobile & remote-control clients,"['AGPL-3.0', 'CLI/WeChat/Telegram', 'Claude Code/Codex/OpenCode/Pi']",[]
+Remux,h3nock/remux,https://getremux.app/,Mobile & remote-control clients,"['MIT', 'iOS', 'herdr']",['远程']
+AndCode,yuga-hashimoto/and-code,https://yuga-hashimoto.github.io/and-code/,Mobile & remote-control clients,"['MIT', 'Android', 'MCP', 'Claude Code/Codex/OpenCode/Antigravity']","['安卓', '远程']"
+Lody iOS,LodyAI/lody-ios,https://github.com/LodyAI/lody-ios,Mobile & remote-control clients,"['AGPL-3.0', 'iOS', 'ACP agents via Lody']",['远程']
+Termish,farlume/termish,https://termish.dev,Mobile & remote-control clients,"['MIT', 'Android/iOS', '5 agents']","['安卓', '多机', '远程']"
+Remote Pi,jacobaraujo7/remote_pi,https://remote-pi.jacobmoura.work,Mobile & remote-control clients,"['MIT (repo-wide license pending)', 'iOS/Android', 'Pi']","['安卓', '自托管']"
+CodexBridge (Gan-Xing),Gan-Xing/CodexBridge,https://github.com/Gan-Xing/CodexBridge,Mobile & remote-control clients,"['no license', 'WeChat/self-host', 'Codex']",['自托管']
+herdr-remote,dcolinmorgan/herdr-remote,https://github.com/dcolinmorgan/herdr-remote,Mobile & remote-control clients,"['AGPL-3.0', 'mac/Win/Linux/Web', 'herdr']","['Windows', '远程']"
+DSH Mobile (sorsama),sorsama/deepseek-harness-mobile,https://dshm.zyphite.com,Mobile & remote-control clients,"['MIT', 'Android', 'DeepSeek Harness']","['安卓', '远程']"
+Tim-Agent,tim-today/tim-agent,https://github.com/tim-today/tim-agent,Mobile & remote-control clients,"['MIT', 'mac/Win/Linux/Web', '5 agents']","['Windows', '远程']"
+Herdr Mobile Relay,0cv/herdr-mobile-relay,https://github.com/0cv/herdr-mobile-relay,Mobile & remote-control clients,"['AGPL-3.0', 'mac/Linux/Web', '11 agents']",['远程']
+LarkAgentX,cv-cat/LarkAgentX,https://larkagentx.cvcat.site,Mobile & remote-control clients,"['no license', 'Web/Feishu', 'Claude Code/Codex']",[]
+Clauntty,eriklangille/clauntty,https://github.com/eriklangille/clauntty,Mobile & remote-control clients,"['no license', 'iOS/mac', 'Claude Code']",['远程']
+OpenCode Mobile (alvarolorentedev),alvarolorentedev/opencode-mobile,https://getopencode.app/,Mobile & remote-control clients,"['Apache-2.0', 'Android/iOS', 'OpenCode']",['安卓']
+OpenCode Mobile,dzianisv/opencode-mobile,https://github.com/dzianisv/opencode-mobile,Mobile & remote-control clients,"['MIT', 'Android', 'OpenCode']","['安卓', '自托管']"
+bothouse,zuiho-kai/bothouse,https://github.com/zuiho-kai/bothouse,Mobile & remote-control clients,"['Apache-2.0', 'Discord/Feishu/Web', 'Claude Code/Codex/Gemini/DeepSeek']",[]
+Clawket,p697/clawket,https://clawket.ai,Mobile & remote-control clients,"['AGPL-3.0', 'iOS/Android/self-host', '6 agents']","['安卓', '自托管']"
+Codex Remote Feishu,kxn/codex-remote-feishu,https://github.com/kxn/codex-remote-feishu,Mobile & remote-control clients,"['no license', 'mac/Win/Linux/Feishu', 'Codex']","['Windows', '远程']"
+Pi-Remote,Xpropel/Pi-Remote,https://github.com/Xpropel/Pi-Remote,Mobile & remote-control clients,"['MIT', 'Web/self-host', 'Pi']","['自托管', '远程']"
+Chums,lcoutodemos/chums,https://chums.club,Mobile & remote-control clients,"['Apache-2.0', 'watchOS/iOS/mac', 'Claude Code/Codex']",['远程']
+cli-in-wechat,sgaofen/cli-in-wechat,https://github.com/sgaofen/cli-in-wechat,Mobile & remote-control clients,"['no license', 'WeChat', 'ACP', '13+ agents']",[]
+Roamgate,powerfooI/roamgate,https://roamgate.dev/,Mobile & remote-control clients,"['MIT', 'Web/PWA', 'herdr']",[]
+GolemBot,0xranx/golembot,https://0xranx.github.io/golembot/,Mobile & remote-control clients,"['MIT', 'CLI/Slack/Telegram/Discord', 'Claude Code/Codex/Cursor/OpenCode']",[]
+9Remote,decolua/9remote,https://9remote.cc,Mobile & remote-control clients,"['Apache-2.0', 'mac/Win/Linux/Web/iOS/Android', '30+ agents']","['安卓', 'Windows', '远程']"
+CCGram,alexei-led/ccgram,https://github.com/alexei-led/ccgram,Mobile & remote-control clients,"['MIT', 'Telegram/tmux', 'Claude Code/Codex/Gemini/Pi']",['远程']
+OpenCode Mobile (beppe2880),beppe2880/opencode-mobile,https://github.com/beppe2880/opencode-mobile,Mobile & remote-control clients,"['MIT', 'Android/iOS', 'OpenCode']",['安卓']
+OpenCode iOS Client,grapeot/opencode_ios_client,https://github.com/grapeot/opencode_ios_client,Mobile & remote-control clients,"['MIT', 'iOS/visionOS', 'OpenCode']",['远程']
+Codex Mobile Bridge,try2love/codex-mobile-bridge,https://try2love.github.io/codex-mobile-bridge/,Mobile & remote-control clients,"['MIT', 'iOS/Android/Web', 'Codex/Claude Code/DSH/ZCode']","['安卓', '远程']"
+herdrup,themartianapp/herdrup,https://herdrup.app/,Mobile & remote-control clients,"['Apache-2.0', 'iOS', '20+ agents']",[]
+Multigravity,GHSaiMo/antigravity-mobile,https://multigravity.app,Mobile & remote-control clients,"['MIT', 'iOS/Android/Web/mac/Win/Linux', 'Antigravity']","['安卓', 'Windows']"
+OpenCode Mobile (Eslamasabry),Eslamasabry/opencode-mobile-next,https://eslamasabry.github.io/opencode-mobile-next/,Mobile & remote-control clients,"['MIT', 'Android', '10 agents']","['安卓', '远程']"
+Porta,L1M80/porta,https://github.com/L1M80/porta,Mobile & remote-control clients,"['MIT', 'PWA/Win/Linux/mac', 'Antigravity']","['Windows', '自托管', '远程']"
+Chat-Codex,uluckyXH/Chat-Codex,https://github.com/uluckyXH/Chat-Codex,Mobile & remote-control clients,"['MIT', 'WeChat/Feishu/TUI', 'Codex']",[]
+tlive,y49/tlive,https://github.com/y49/tlive,Mobile & remote-control clients,"['MIT', 'Telegram/Feishu/Web', 'Claude Code/Codex']",['自托管']
+MobileVC,JayCRL/MobileVC,https://www.mobilevc.top,Mobile & remote-control clients,"['MIT', 'PWA', 'DeepSeek Harness']",['远程']
+Antigravity Mobile,AvenalJ/AntigravityMobile,https://github.com/AvenalJ/AntigravityMobile,Mobile & remote-control clients,"['MIT', 'Win/Android/Web', 'Antigravity']","['安卓', 'Windows', '远程']"
+Antigravity Telegram Suite,emreturkmencom/antigravity-telegram-suite,https://github.com/emreturkmencom/antigravity-telegram-suite,Mobile & remote-control clients,"['MIT', 'Telegram/mac/Win/Linux', 'Antigravity']","['Windows', '并行']"
+Plannotator,backnotprop/plannotator,https://plannotator.ai,Session viewers & companion tools,"['Apache-2.0', 'CLI/Web', 'MCP', '10 agents']",[]
+Coucou,Louis-CFM/coucou,https://louis-cfm.github.io/coucou/,Session viewers & companion tools,"['MIT (mod.)', 'mac/Win/Linux/iOS/Android', '10+ agents']","['安卓', 'Windows', '远程']"
+Clawd on Desk,rullerzhou-afk/clawd-on-desk,https://clawdondesk.com/,Session viewers & companion tools,"['AGPL-3.0', 'mac/Win/Linux', '29 agents']","['Windows', '远程']"
+AgentsView,kenn-io/agentsview,https://www.agentsview.io/,Session viewers & companion tools,"['MIT', 'mac/Win/Linux/CLI/Web', 'MCP', 'reads 50+ agents']","['Windows', '远程']"
+peon-ping,PeonPing/peon-ping,https://www.peonping.com,Session viewers & companion tools,"['MIT', 'mac/Linux/Win/CLI', 'MCP', '9+ agents']","['Windows', '远程']"
+claude-devtools,matt1398/claude-devtools,https://claude-dev.tools,Session viewers & companion tools,"['MIT', 'mac/Win/Linux/Docker', 'reads Claude Code']",['Windows']
+CodeIsland,wxtsky/CodeIsland,https://github.com/wxtsky/CodeIsland,Session viewers & companion tools,"['MIT', 'mac/iOS/watchOS', '30+ agents']",['远程']
+Omnilogue,jhlee0409/omnilogue,https://jhlee0409.github.io/omnilogue/,Session viewers & companion tools,"['MIT', 'mac/Win/Linux/Web', '10+ agents']",['Windows']
+Open Island,Octane0411/open-vibe-island,https://github.com/Octane0411/open-vibe-island,Session viewers & companion tools,"['GPL-3.0', 'mac', '15 agents']",[]
+agent-flow,patoles/agent-flow,https://github.com/patoles/agent-flow,Session viewers & companion tools,"['Apache-2.0', 'VS Code/Web', 'reads Claude Code/Codex']",[]
+Wake,iAmCorey/Wake,https://wake.cool,Session viewers & companion tools,"['MIT', 'mac/Linux/Win', 'MCP', 'reads 25+ agents']","['Windows', '多机', '远程']"
+Code-Codex,Rice-dog/code-codex,https://github.com/Rice-dog/code-codex,Session viewers & companion tools,"['MIT', 'Win', 'Codex']",['Windows']
+Agent HUD,jazzenchen/agent-hud-open,https://agenthud.app,Session viewers & companion tools,"['Apache-2.0', 'mac/Win/Linux/iOS', '27 agents']","['Windows', '远程']"
+Kanzo,emanuele-em/kanzo,https://github.com/emanuele-em/kanzo,Session viewers & companion tools,"['AGPL-3.0', 'mac/Win/Linux/Web', 'MCP', 'Claude Code/Codex']",['Windows']
+cass,Dicklesworthstone/coding_agent_session_search,https://github.com/Dicklesworthstone/coding_agent_session_search,Session viewers & companion tools,"['MIT (mod.)', 'mac/Linux/Win/TUI', '30+ agents']",['Windows']
+Claude Code Log,daaain/claude-code-log,https://daaain.github.io/claude-code-log/,Session viewers & companion tools,"['MIT', 'CLI/TUI/Web', 'reads Claude Code']",[]
+Claude Code Agent Monitor,hoangsonww/Claude-Code-Agent-Monitor,https://hoangsonww.github.io/Claude-Code-Agent-Monitor/,Session viewers & companion tools,"['MIT', 'Web/mac/Win/VS Code/CLI', 'MCP', 'Claude Code/Cursor/Codex']","['Windows', '自托管']"
+claude-share,Paradigm-Study/claude-share,https://github.com/Paradigm-Study/claude-share,Session viewers & companion tools,"['MIT', 'Claude Code plugin/self-host', 'Claude Code']",['自托管']
+Ping Island,erha19/ping-island,https://erha19.github.io/ping-island/,Session viewers & companion tools,"['Apache-2.0', 'mac', '15+ agents']",['远程']
+Agenttrail,sodiumsun/agenttrail,https://github.com/sodiumsun/agenttrail,Session viewers & companion tools,"['MIT', 'Web/Herdr', 'reads Claude Code/Codex/pi/+']",[]
+herdr-reviewr,persiyanov/herdr-reviewr,https://github.com/persiyanov/herdr-reviewr,Session viewers & companion tools,"['MIT', 'TUI', 'Claude Code/Codex/OpenCode/Pi']",[]
+Notchi,sk-ruban/notchi,https://notchi.app/,Session viewers & companion tools,"['GPL-3.0', 'mac', 'reads Claude Code/Codex']",[]
+Obelisk,tommy0103/obelisk,https://obelisk.antinomie.org,Session viewers & companion tools,"['AGPL-3.0', 'mac/Win/Linux/CLI', 'reads 11 agents']",['Windows']
+agent-sessions,jazzyalex/agent-sessions,https://github.com/jazzyalex/agent-sessions,Session viewers & companion tools,"['MIT', 'mac', 'reads 16 agents']",[]
+claude-replay,es617/claude-replay,https://es617.dev/claude-replay/,Session viewers & companion tools,"['MIT', 'CLI/Web', 'reads 7 agents']",[]
+Agent Notifications,777genius/agent-notifications,https://agent-notifications.com,Session viewers & companion tools,"['GPL-3.0', 'mac/Win/Linux/CLI', 'MCP', '7 agents']",['Windows']
+herdr-annotate,plannotator/herdr-annotate,https://github.com/plannotator/herdr-annotate,Session viewers & companion tools,"['MIT', 'TUI', 'herdr']",[]
+agentacct,mikehasa/agentacct,https://github.com/mikehasa/agentacct,Session viewers & companion tools,"['MIT', 'mac/Linux/WSL/TUI', 'MCP', '8 agents']",[]
+Capri,mochiiwuff/capri-desktop,https://github.com/mochiiwuff/capri-desktop,Session viewers & companion tools,"['Custom (non-commercial)', 'Win', 'Claude Code/Codex/Antigravity']",['Windows']
+pixtuoid,pixtuoid/pixtuoid,https://pixtuoid.dev,Session viewers & companion tools,"['MIT', 'mac/Linux/Win/TUI', '15 agents']",['Windows']
+tmux-agent-sidebar,hiroppy/tmux-agent-sidebar,https://hiroppy.github.io/tmux-agent-sidebar/,Session viewers & companion tools,"['MIT', 'tmux', 'Claude Code/Codex/OpenCode']","['Windows', '并行']"
+Claude Code Filetree,data-goblin/claude-code-filetree,https://github.com/data-goblin/claude-code-filetree,Session viewers & companion tools,"['MIT', 'CLI/Claude Desktop', 'Claude Code']",[]
+MioIsland,MioMioOS/MioIsland,https://miomioos.github.io/MioIsland/,Session viewers & companion tools,"['CC BY-NC-4.0', 'mac/iOS', 'reads Claude Code/Codex']",['远程']
+Memory Forge RS,voidcraft-dev/memory-forge-rs,https://github.com/voidcraft-dev/memory-forge-rs,Session viewers & companion tools,"['MIT', 'mac/Win/Linux', '20+ agents']",['Windows']
+Agent Standup,Atoll92/agent-standup,https://agent-standup.com,Session viewers & companion tools,"['MIT', 'VS Code/CLI/Desktop', 'Claude Code/Codex/Mistral Vibe/Cowork']",[]
+ClawMetry,vivekchand/clawmetry,https://clawmetry.com/,Session viewers & companion tools,"['MIT (Pro: closed)', 'mac/Win/Linux', 'reads 32 agents']",['Windows']
+Bailong Desktop Pet,Wunsch2048/codex-bailong-desktop-pet,https://github.com/Wunsch2048/codex-bailong-desktop-pet,Session viewers & companion tools,"['No license', 'Win/Linux/mac', 'Codex']",['Windows']
+Sessions Viewer,jerrywu001/cc-sessions-viewer,https://sessions-viewer.js-bridge.com,Session viewers & companion tools,"['MIT', 'mac/Win/Linux', 'reads 7 agents']",['Windows']
+agit,Einsia/agent-git,https://agent-git.com,Session viewers & companion tools,"['MIT', 'mac/Linux/Win/CLI', 'MCP', '5 agents']","['Windows', '远程']"
+whatsmyagentdoing,Charonyuu/whatsmyagentdoing,https://charonyuu.github.io/whatsmyagentdoing/,Session viewers & companion tools,"['MIT', 'Web/CLI', 'reads 12 agents']",[]
+OpenSync,waynesutton/opensync,https://www.opensync.dev/,Session viewers & companion tools,"['MIT', 'Web/self-host', 'reads 6 agents']",['自托管']
+agentplay,Entelligence-AI/agentplay,https://entelligence.ai/agentplay,Session viewers & companion tools,"['Apache-2.0', 'Web/local', '10+ agents']",[]
+Codex Mate,SakuraByteCore/codexmate,https://sakurabytecore.github.io/codexmate/,Session viewers & companion tools,"['Apache-2.0', 'CLI/Web/mac/Win/Linux', 'MCP', 'reads 9 agents']",['Windows']
+memex,nicosuave/memex,https://github.com/nicosuave/memex,Session viewers & companion tools,"['MIT', 'CLI/TUI', 'MCP', '6 agents']",[]
+Claude Code Karma,JayantDevkar/claude-code-karma,https://github.com/JayantDevkar/claude-code-karma,Session viewers & companion tools,"['Apache-2.0', 'Web/local', 'Claude Code']",[]
+My Office,khanh020905/my-office,https://github.com/khanh020905/my-office,Session viewers & companion tools,"['MIT', 'mac/Win/Linux', 'Claude Code']",['Windows']
+Opaline,evrendom/opaline,https://opaline.evren.so/,Session viewers & companion tools,"['Apache-2.0', 'mac/Linux', 'MCP', 'reads Claude Code/Codex/Gemini CLI']",[]
+AgentDeck,puritysb/AgentDeck,https://puritysb.github.io/AgentDeck/,Session viewers & companion tools,"['MIT', 'mac/iOS/Android/Stream Deck/ESP32', '10+ agents']","['安卓', '远程']"
+Code-Notify,mylee04/code-notify,https://github.com/mylee04/code-notify,Session viewers & companion tools,"['MIT', 'mac/Win/Linux', 'Claude Code/Codex/Gemini CLI/omp']",['Windows']
+agtop,ldegio/agtop,https://github.com/ldegio/agtop,Session viewers & companion tools,"['GPL-2.0', 'CLI/TUI', 'reads Claude Code/Codex']",[]
+Claudoscope,cordwainersmith/Claudoscope,https://claudoscope.com/,Session viewers & companion tools,"['MIT', 'mac', 'Claude Code']",[]
+CC Sessions,ccpopy/cc-sessions,https://github.com/ccpopy/cc-sessions,Session viewers & companion tools,"['MIT', 'mac/Win/Linux/CLI', 'reads Codex/Claude Code/OpenCode/Cursor']",['Windows']
+QuotaView,Duoasa/QuotaView,https://quotaview.app/en/,Session viewers & companion tools,"['GPL-3.0', 'mac/Win', '10 agents']",['Windows']
+Codbash,vakovalskii/codbash,https://github.com/vakovalskii/codbash,Session viewers & companion tools,"['MIT', 'mac/Win/Linux/Web', 'reads 10 agents']",['Windows']
+unsnooze,saaranshM/unsnooze,https://unsnooze.dev/,Session viewers & companion tools,"['MIT', 'mac/Linux/Win/CLI', '8 agents']",['Windows']
+Poirot,a7t-ai/poirot,https://poirot.fyi,Session viewers & companion tools,"['MIT', 'mac', 'reads Claude Code']",[]
+AgentLogs,agentlogs/agentlogs,https://agentlogs.ai,Session viewers & companion tools,"['FSL-1.1→Apache-2.0', 'Web/self-host/CLI', 'reads 5 agents']",['自托管']
+Pi Session Manager,Dwsy/pi-session-manager,https://dwsy.github.io/pi-session-manager/en/,Session viewers & companion tools,"['MIT (no LICENSE file)', 'mac/Win/Linux/Web/CLI', 'reads 7 agents']",['Windows']
+Crystal,stravu/crystal,https://github.com/stravu/crystal,Archived & notable,"['MIT', 'mac/Win/Linux']","['Windows', '并行']"
+Terragon,terragon-labs/terragon-oss,https://github.com/terragon-labs/terragon-oss,Archived & notable,['Apache-2.0'],['多机']
+Omnara,omnara-ai/omnara,https://github.com/omnara-ai/omnara,Archived & notable,['Apache-2.0'],['远程']
+1code,21st-dev/1code,https://github.com/21st-dev/1code,Archived & notable,['Apache-2.0'],['并行']
+opcode,winfunc/opcode,https://github.com/winfunc/opcode,Archived & notable,['AGPL-3.0'],[]
+automaker,AutoMaker-Org/automaker,https://github.com/AutoMaker-Org/automaker,Archived & notable,['MIT'],[]
+Aperant,AndyMik90/Aperant,https://aperant.com,Archived & notable,['AGPL-3.0'],['并行']
+CodexMonitor,Dimillian/CodexMonitor,https://github.com/Dimillian/CodexMonitor,Archived & notable,['MIT'],"['并行', '远程']"
+toad,batrachianai/toad,https://github.com/batrachianai/toad,Archived & notable,['AGPL-3.0'],[]
+ralphy,michaelshimeles/ralphy,https://github.com/michaelshimeles/ralphy,Archived & notable,['license: see repo'],['并行']
+Antfarm,snarktank/antfarm,https://www.antfarm.cool/,Archived & notable,['MIT'],[]
+claude-code.nvim,greggh/claude-code.nvim,https://github.com/greggh/claude-code.nvim,Archived & notable,['MIT'],[]
+VibeTunnel,amantus-ai/vibetunnel,https://github.com/amantus-ai/vibetunnel,Archived & notable,['MIT'],['远程']
+lark-channel-bridge,zarazhangrui/lark-coding-agent-bridge,https://github.com/zarazhangrui/lark-coding-agent-bridge,Archived & notable,['MIT'],[]
+abtop,graykode/abtop,https://github.com/graykode/abtop,Archived & notable,['MIT'],['Windows']
+Goose,,https://github.com/aaif-goose/goose,"Related: agents, frameworks & protocols",[],[]
+Hermes Agent,,https://github.com/NousResearch/hermes-agent,"Related: agents, frameworks & protocols",[],[]
+OpenClaw,,https://github.com/openclaw/openclaw,"Related: agents, frameworks & protocols",[],['自托管']
+Xum (formerly mux),,https://xum.coder.com/,"Related: agents, frameworks & protocols",[],"['并行', '远程']"
+Orkas,,https://orkas.ai,"Related: agents, frameworks & protocols",[],[]
+CodePilot,,https://github.com/op7418/CodePilot,"Related: agents, frameworks & protocols",[],['远程']
+BossConsole,,https://bossconsole.ai/,"Related: agents, frameworks & protocols",[],[]
+OpenSwarm,,https://github.com/Intrect-io/OpenSwarm,"Related: agents, frameworks & protocols",[],[]
+Agency Orchestrator,,https://github.com/jnMetaCode/agency-orchestrator,"Related: agents, frameworks & protocols",[],[]
+Grok Build Agents Window (formerly Cursor),,https://grok.com/news/cursor-is-now-grok-build,"Related: agents, frameworks & protocols",[],"['Windows', '并行', '远程']"
+Codex app,,https://openai.com/codex/,"Related: agents, frameworks & protocols",[],"['Windows', '并行']"
+Claude Code desktop,,https://code.claude.com/docs/en/desktop,"Related: agents, frameworks & protocols",[],"['Windows', '并行', '远程']"
+Antigravity,,https://antigravity.google,"Related: agents, frameworks & protocols",[],['并行']
+Ona,,https://ona.com,"Related: agents, frameworks & protocols",[],[]
+FleetQ,,https://github.com/escapeboy/agent-fleet-o,"Related: agents, frameworks & protocols",[],[]
+AgentTier,,https://github.com/agenttier/agenttier,"Related: agents, frameworks & protocols",[],[]
+Ruflo (formerly claude-flow),,https://github.com/ruvnet/ruflo,"Related: agents, frameworks & protocols",[],['协调']
+CodeLayer / HumanLayer,,https://github.com/humanlayer/humanlayer,"Related: agents, frameworks & protocols",[],[]
+Symphony,,https://github.com/openai/symphony,"Related: agents, frameworks & protocols",[],[]
+Sandcastle,,https://github.com/mattpocock/sandcastle,"Related: agents, frameworks & protocols",[],[]
+Model Context Protocol (MCP),,https://modelcontextprotocol.io,"Related: agents, frameworks & protocols",[],[]
+Agent Client Protocol (ACP),,https://agentclientprotocol.com,"Related: agents, frameworks & protocols",[],[]
+codex-profiles,,https://github.com/Ducksss/codex-profiles,"Related: agents, frameworks & protocols","['CODEX_HOME', 'auth.json', 'MIT']",[]
+Worktrunk,,https://github.com/max-sixty/worktrunk,"Related: agents, frameworks & protocols",['Apache-2.0'],['并行']

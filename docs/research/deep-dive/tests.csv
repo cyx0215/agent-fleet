@@ -1,0 +1,22 @@
+﻿测试条件,用例,结果,秒
+原样 · 桥与 Git,TestHandleBridgeCallCrossNodeWatchFlow,PASS,0.01
+原样 · 桥与 Git,TestWatchDeliveryRetriesAbsentTargetNode,PASS,2.09
+原样 · 桥与 Git,TestCrossNodeThreadArchiveAndList,PASS,0.00
+原样 · 桥与 Git,TestCreateWorktree,PASS,1.27
+原样 · 桥与 Git,TestCreateWorktreeRejectsMergeInProgress,PASS,0.35
+原样 · 桥与 Git,TestRemoveWorktree,PASS,0.93
+原样 · 桥与 Git,TestListWorktrees,PASS,1.00
+原样 · 桥与 Git,TestRemoveWorktreeOptions,PASS,2.96
+原样 · 210s,TestCodexThroughHub,FAIL,64.18
+原样 · 210s,TestACPThroughHub,FAIL,63.05
+原样 · 210s,TestImportACPThroughHub,FAIL,63.57
+原样 · 210s,TestTwoEntries,PASS,8.71
+原样 · 210s,TestOrchestrationThroughHub,PASS,6.66
+原样 · 210s,TestWatchNeedsInputAnswerCompletedThroughHub,整组超时,—
+测试桩 .exe · 320s,TestCodexThroughHub,PASS,4.48
+测试桩 .exe · 320s,TestACPThroughHub,PASS,5.54
+测试桩 .exe · 320s,TestImportACPThroughHub,FAIL,10.00
+测试桩 .exe · 320s,TestTwoEntries,PASS,11.02
+测试桩 .exe · 320s,TestOrchestrationThroughHub,PASS,6.85
+测试桩 .exe · 320s,TestWatchNeedsInputAnswerCompletedThroughHub,PASS,6.59
+桩 .exe + 正斜杠,TestImportACPThroughHub,PASS,8.14
